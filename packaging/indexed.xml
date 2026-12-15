@@ -27,6 +27,13 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\External\TvdbLib.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f691bee0-e316-5573-bfc3-15700f717006}-TvdbLib.dll</ZipFileName>
+              <DestinationFilename>%Base%\TvdbLib.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\language\ClickfinderPG\de.xml</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{fd0c3dd5-f4e6-5d48-a9ea-915b190f067e}-de.xml</ZipFileName>
               <DestinationFilename>%Language%\ClickfinderPG\de.xml</DestinationFilename>
@@ -835,7 +842,7 @@ Click Next to continue or Cancel to exit Setup.
           <Revision>999</Revision>
         </MaxVersion>
         <WarnOnly>true</WarnOnly>
-        <Message>Clickfinder ProgramGuide 1.6.4.999 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
+        <Message>Clickfinder ProgramGuide 1.6.4.1000 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
         <Name>MediaPortal</Name>
         <Condition>None</Condition>
       </DependencyItem>
@@ -855,7 +862,7 @@ Click Next to continue or Cancel to exit Setup.
           <Revision>999</Revision>
         </MaxVersion>
         <WarnOnly>true</WarnOnly>
-        <Message>Clickfinder ProgramGuide 1.6.4.999 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
+        <Message>Clickfinder ProgramGuide 1.6.4.1000 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
         <Name>Installer</Name>
         <Condition>None</Condition>
       </DependencyItem>
@@ -865,7 +872,7 @@ Click Next to continue or Cancel to exit Setup.
     <Items />
   </PluginDependencies>
   <GeneralInfo>
-    <Name>Clickfinder ProgramGuide 1.6.4.999 (MP 1.39)</Name>
+    <Name>Clickfinder ProgramGuide 1.6.4.1000 (MP 1.39)</Name>
     <Id>c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77</Id>
     <Author>Scrounger; MediaPortal 1.39 port by gheitmann</Author>
     <HomePage>https://github.com/gheitmann/ClickfinderProgramGuide</HomePage>
@@ -875,10 +882,10 @@ Click Next to continue or Cancel to exit Setup.
       <Major>1</Major>
       <Minor>6</Minor>
       <Build>4</Build>
-      <Revision>999</Revision>
+      <Revision>1000</Revision>
     </Version>
     <ExtensionDescription>Clickfinder ProgramGuide shows the TV Movie/Clickfinder programme guide inside MediaPortal 1.39 (AnyCPU, x86 + x64) with highlights, genre categories, details, episode previews and BasicHome overlay properties. Port of github.com/Scrounger/clickfinder-programguide 1.6.4.0 to the 1.39 assemblies (Core/TVDatabase/TvBusinessLayer/TvPlugin 1.39, enrichEPG 1.6.4.1, .NET 4.7.2, CompatibleVersion 1.39.0.0). The guide data is read from MediaPortal's TV database, so TV Movie EPG Import++ must have imported the TV Movie programme data (table TvMovieProgram); the old Clickfinder database path is only needed for the poster images. Language: German (upstream file); optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.</ExtensionDescription>
-    <VersionDescription>1.6.4.999: MediaPortal 1.39 port of upstream 1.6.4.0. Built AnyCPU against the 1.39 assemblies: ClickfinderProgramGuide.dll 1.6.4.999 (671,744 B), references Core/TVDatabase/TvBusinessLayer/TvPlugin/Utils/Common.Utils/Dialogs 1.39.0.0, Gentle 1.5.0.29113, enrichEPG 1.6.4.1; CompatibleVersion changed from 1.4.0.0 to 1.39.0.0. The old ClickfinderDB.vb (Jet OLEDB) was already fully commented out upstream and is not used; no native 32-bit dependency remains. Settings getters are null-safe so the plugin no longer crashes at startup when the TV server settings/database are unavailable. Runtime tests: x64 client loads the plugin (file version 1.6.4.999, compatible) and initializes StartGuiWindow/HighlightsGuiWindow; x86 client loads it as well. Test clients have no TV Movie programme table, so the BasicHome overlay query logs 'no such table'/SQL error until TV Movie EPG Import++ has imported data; full functionality needs TV Movie EPG Import++ data and Clickfinder images. Bundles enrichEPG 1.6.4.1 (NeverOverwrite) so the plugin also loads without a separate TV Movie EPG Import++ installation of that library.</VersionDescription>
+    <VersionDescription>1.6.4.1000: MediaPortal 1.39 port of upstream 1.6.4.0. Built AnyCPU against the 1.39 assemblies: ClickfinderProgramGuide.dll 1.6.4.1000 (671,744 B), references Core/TVDatabase/TvBusinessLayer/TvPlugin/Utils/Common.Utils/Dialogs 1.39.0.0, Gentle 1.5.0.29113, enrichEPG 1.6.4.1; CompatibleVersion changed from 1.4.0.0 to 1.39.0.0. The old ClickfinderDB.vb (Jet OLEDB) was already fully commented out upstream and is not used; no native 32-bit dependency remains. Settings getters are null-safe so the plugin no longer crashes at startup when the TV server settings/database are unavailable. Runtime tests: x64 client loads the plugin (file version 1.6.4.1000, compatible) and initializes StartGuiWindow/HighlightsGuiWindow; x86 client loads it as well. Test clients have no TV Movie programme table, so the BasicHome overlay query logs 'no such table'/SQL error until TV Movie EPG Import++ has imported data; full functionality needs TV Movie EPG Import++ data and Clickfinder images. Bundles enrichEPG 1.6.4.1 (NeverOverwrite) so the plugin also loads without a separate TV Movie EPG Import++ installation of that library. Includes TvdbLib 0.8.8.0 rebuilt as AnyCPU in the MediaPortal base folder; the upstream copy was x86-only.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation />
     <ReleaseDate>2026-12-15T00:00:00</ReleaseDate>
@@ -930,6 +937,13 @@ Click Next to continue or Cancel to exit Setup.
         <LocalFileName>..\External\enrichEPG.dll</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{58e32e52-fd69-5042-bca7-ec4e7317057b}-enrichEPG.dll</ZipFileName>
         <DestinationFilename>%Plugins%\Windows\enrichEPG.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\External\TvdbLib.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f691bee0-e316-5573-bfc3-15700f717006}-TvdbLib.dll</ZipFileName>
+        <DestinationFilename>%Base%\TvdbLib.dll</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />

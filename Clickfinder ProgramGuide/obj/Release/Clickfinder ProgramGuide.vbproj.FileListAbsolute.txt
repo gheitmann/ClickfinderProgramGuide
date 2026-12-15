@@ -133,3 +133,137 @@ D:\Projekte\Clickfinder ProgramGuide\Clickfinder ProgramGuide\bin\Release\Skin M
 D:\Projekte\Clickfinder ProgramGuide\Clickfinder ProgramGuide\bin\Release\Skin Mods\Titan\Media\osd_CPG_button_nofocus.png
 D:\Projekte\Clickfinder ProgramGuide\Clickfinder ProgramGuide\obj\Release\Clickfinder ProgramGuide.vbproj.GenerateResource.Cache
 D:\Projekte\Clickfinder ProgramGuide\Clickfinder ProgramGuide\obj\Release\Clickfinder ProgramGuide.vbprojResolveAssemblyReference.cache
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_DetailBG.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_SepHor.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_recOnce.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_recSeries.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_ListBG.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_overlay.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R1.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R2.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R3.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R4.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R5.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R6.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_Sep.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_TopBarBG.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\hover_ClickfinderProgramGuide.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_DetailBG.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_ListBG.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_overlay.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R1.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R2.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R3.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R4.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R5.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R6.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_recOnce.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_recSeries.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_Sep.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_SepHor.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_TopBarBG.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\hover_ClickfinderProgramGuide.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\language\ClickfinderPG\de.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuide.HiddenMenu.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuide.window.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuide.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideCategories.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideDetail.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideDialogSelect2.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideEpisodePreview.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideHighlights.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideItems.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\ClickfinderProgramGuideSetting.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPGTvWish.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_R1.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_R2.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_R3.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_R4.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_R5.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_R6.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_recOnce.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\ClickfinderPG_recSeries.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\hover_ClickfinderProgramGuide.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\icon_ClickfinderProgramGuide.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\dolby.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK0.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK12.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK18.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK6.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\hd.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\sd.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\stereo.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\Titan\Media\panel_Clickfinder ProgramGuide.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\Default Wide\BasicHomeExtraInfos.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuide.HiddenMenu.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuide.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideDetail.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideItems.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideCategories.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideHighlights.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideEpisodePreview.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\ClickfinderPGTvWish.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\dolby.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK0.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK12.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK18.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK6.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\hd.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\sd.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\stereo.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.BasicHome.Overlay.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideCategories.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideDialogSelect2.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideDetail.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideDialogSelect2.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideEpisodePreview.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideHighlights.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\ClickfinderPGTvWish.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideItems.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\dolby.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK0.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK12.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK18.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK6.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\hd.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\stereo.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\sd.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.HiddenMenu.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Arrow back.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Dokumentationen.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Fußball LIVE.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\HDTV.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\LateTime.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Magazine.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Movies.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Now.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Preview.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\PrimeTime.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Reportagen.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Serien.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Sky Cinema.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Sky Dokumentationen.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Sport.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\Categories\Tages Tipps.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\MediaPortal\thumbs\Clickfinder ProgramGuide\ClickfinderPG_logo.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\Default Wide\TVSeries.HiddenMenu.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\StreamedMP\TVOSD.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\StreamedMP\TVSeries.Common.HiddenMenu.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\Titan\Media\osd_CPG_button_focus.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\Titan\Media\osd_CPG_button_nofocus.png
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\Titan\TVOSD.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\Skin Mods\Titan\TVSeries.hiddenmenu.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\ClickfinderProgramGuide.dll
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\ClickfinderProgramGuide.pdb
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\portbuild\ClickfinderProgramGuide.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\Clickfinder ProgramGuide.vbproj.AssemblyReference.cache
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.Resources.resources
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.Setup.resources
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.EditCategorie.resources
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.TvMoviePluginError.resources
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\Clickfinder ProgramGuide.vbproj.GenerateResource.cache
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\Clickfinder ProgramGuide.vbproj.CoreCompileInputs.cache
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.dll
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.xml
+C:\OpenCode\ClickFinderProgramGuide\Clickfinder ProgramGuide\obj\Release\ClickfinderProgramGuide.pdb

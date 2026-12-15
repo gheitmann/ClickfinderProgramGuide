@@ -15,7 +15,7 @@ DEFAULT_XML = os.path.join(PKG_DIR, "indexed.xml")
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", default=os.path.join(ROOT, "dist", "ClickfinderProgramGuide-1.6.4.999-MP139.mpe1"))
+    parser.add_argument("--output", default=os.path.join(ROOT, "dist", "ClickfinderProgramGuide-1.6.4.1000-MP139.mpe1"))
     args = parser.parse_args()
 
     root = ET.parse(DEFAULT_XML).getroot()
