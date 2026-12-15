@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -11,7 +11,7 @@
     <AssemblyName>ClickfinderProgramGuide</AssemblyName>
     <FileAlignment>512</FileAlignment>
     <MyType>Windows</MyType>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <OptionExplicit>On</OptionExplicit>
     <OptionCompare>Text</OptionCompare>
     <OptionStrict>Off</OptionStrict>
@@ -61,41 +61,33 @@
     <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Common.Utils, Version=1.2.1.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="Common.Utils">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Configuration, Version=1.2.2.0, Culture=neutral, processorArchitecture=x86">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Configuration.exe</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Core, Version=1.2.1.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Databases, Version=1.2.2.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="Databases">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Databases.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Dialogs, Version=1.2.1.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="Dialogs">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="enrichEPG, Version=1.6.2.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\enrichEPG.dll</HintPath>
-    </Reference>
-    <Reference Include="Gentle.Common, Version=1.5.0.29111, Culture=neutral, PublicKeyToken=80b5de62e27be49b, processorArchitecture=MSIL">
+    <Reference Include="enrichEPG"><SpecificVersion>False</SpecificVersion><HintPath>..\External\enrichEPG.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Gentle.Common">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Gentle.Common.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Gentle.Framework, Version=1.5.0.29111, Culture=neutral, PublicKeyToken=80b5de62e27be49b, processorArchitecture=MSIL">
+    <Reference Include="Gentle.Framework">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Gentle.Framework.dll</HintPath>
       <Private>False</Private>
@@ -114,39 +106,34 @@
     <Reference Include="System.Xml.Linq">
       <RequiredTargetFramework>3.5</RequiredTargetFramework>
     </Reference>
-    <Reference Include="TvBusinessLayer, Version=1.2.2.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="TvBusinessLayer">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvBusinessLayer.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="TvControl, Version=1.2.3.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="TvControl">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvControl.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="TVDatabase, Version=1.2.1.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="TVDatabase">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TVDatabase.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="TvLibrary.Interfaces, Version=1.2.3.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="TvLibrary.Interfaces">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvLibrary.Interfaces.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="TvPlugin, Version=1.2.1.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="TvPlugin">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\TvPlugin.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Utils, Version=1.2.1.0, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="Utils">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="WindowPlugins, Version=1.2.2.0, Culture=neutral, processorArchitecture=x86">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\WindowPlugins.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>

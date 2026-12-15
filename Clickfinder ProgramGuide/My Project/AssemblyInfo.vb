@@ -1,4 +1,4 @@
-﻿Imports System
+Imports System
 Imports System.Reflection
 Imports System.Runtime.InteropServices
 
@@ -6,7 +6,7 @@ Imports System.Runtime.InteropServices
 Imports MediaPortal.Common.Utils
 
 'MP 1.4
-<Assembly: CompatibleVersion("1.4.0.0", "1.1.6.27644")> 
+<Assembly: CompatibleVersion("1.39.0.0", "1.1.6.27644")> 
 
 <Assembly: UsesSubsystem("MP.Config")> 
 <Assembly: UsesSubsystem("MP.SkinEngine")> 
@@ -40,5 +40,5 @@ Imports MediaPortal.Common.Utils
 ' übernehmen, indem Sie "*" eingeben:
 ' <Assembly: AssemblyVersion("1.0.*")> 
 
-<Assembly: AssemblyVersion("1.6.4.0")> 
-<Assembly: AssemblyFileVersion("1.6.4.0")> 
+<Assembly: AssemblyVersion("1.6.4.999")> 
+<Assembly: AssemblyFileVersion("1.6.4.999")> 

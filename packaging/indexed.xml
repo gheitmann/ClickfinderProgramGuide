@@ -1,0 +1,1612 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Main</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Clickfinder ProgramGuide plugin files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\bin\Release\ClickfinderProgramGuide.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f80d5b34-266e-565f-a87b-241d332e4a73}-ClickfinderProgramGuide.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\ClickfinderProgramGuide.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>NeverOverwrite</UpdateOption>
+              <LocalFileName>..\External\enrichEPG.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{58e32e52-fd69-5042-bca7-ec4e7317057b}-enrichEPG.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\enrichEPG.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\language\ClickfinderPG\de.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fd0c3dd5-f4e6-5d48-a9ea-915b190f067e}-de.xml</ZipFileName>
+              <DestinationFilename>%Language%\ClickfinderPG\de.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Skins">
+        <ParentGroup />
+        <DisplayName>Legacy skin files</DisplayName>
+        <DefaulChecked>false</DefaulChecked>
+        <Description>Old 2014 skin files for Titan, StreamedMP and DefaultWide (not the 1.39 default skin DefaultWideHD; enable only if the active skin has no ClickfinderProgramGuide.xml)</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuide.HiddenMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f6104a08-4d2f-50c3-8e8b-e03345e04881}-ClickfinderProgramGuide.HiddenMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuide.HiddenMenu.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuide.window.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5661cdfa-a6f5-559c-93d0-81709891a041}-ClickfinderProgramGuide.window.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuide.window.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuide.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ecd68f3c-aa84-533b-bc6f-f213e4adc76a}-ClickfinderProgramGuide.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuide.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideCategories.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b2b30897-6d1c-5633-a409-5d7d71817ac1}-ClickfinderProgramGuideCategories.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideCategories.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideDetail.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e79254fc-6ec6-51e5-ac93-d2176e193863}-ClickfinderProgramGuideDetail.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideDetail.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideDialogSelect2.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{81d1a5a5-6a4f-5ae6-b0f8-2606c23a2463}-ClickfinderProgramGuideDialogSelect2.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideDialogSelect2.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideEpisodePreview.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9ba1c532-8546-5722-afb2-00efd7f4e508}-ClickfinderProgramGuideEpisodePreview.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideEpisodePreview.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideHighlights.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d8da6947-49c0-5b19-953d-ea8bdc0f8be5}-ClickfinderProgramGuideHighlights.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideHighlights.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideItems.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{89191542-9410-5ca7-8418-df2a955e0cca}-ClickfinderProgramGuideItems.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideItems.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideSetting.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{35beb827-1380-5d08-889e-28533b469609}-ClickfinderProgramGuideSetting.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideSetting.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPGTvWish.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bc03450f-2322-53ec-b0fe-f48d35a3cf54}-ClickfinderPGTvWish.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPGTvWish.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1f535841-118d-510d-b1c6-addd82d92b6c}-ClickfinderPG_R1.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2b05097d-9a04-5239-9c4b-437b32135914}-ClickfinderPG_R2.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e458c402-abc7-50d2-96a8-7fc00ddf02e9}-ClickfinderPG_R3.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8108f267-b949-5931-beb5-f37b4b69a928}-ClickfinderPG_R4.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{16cb3a0a-e90a-5c80-ad56-40182ffacd3a}-ClickfinderPG_R5.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ca788b44-3f23-567a-98ef-92e632dd3c11}-ClickfinderPG_R6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_recOnce.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d2313680-52f6-515b-af1d-b01da0625114}-ClickfinderPG_recOnce.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_recOnce.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_recSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7e6e8b4e-b8cb-5623-8d5a-9f6f50606d43}-ClickfinderPG_recSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_recSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\hover_ClickfinderProgramGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{686ad411-12a9-57be-abec-304019ea7cbb}-hover_ClickfinderProgramGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\hover_ClickfinderProgramGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\icon_ClickfinderProgramGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{480f7027-e950-54a6-801f-1151e1fd3fa0}-icon_ClickfinderProgramGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\icon_ClickfinderProgramGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\panel_Clickfinder ProgramGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2d4dacef-863a-5335-b674-f6c2cde27946}-panel_Clickfinder ProgramGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\panel_Clickfinder ProgramGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{37433353-783d-59ba-8994-9b8792998b8d}-FSK0.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a72105ee-f029-5de5-b8c9-1764351077e7}-FSK12.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK18.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{939a27fd-a3ac-5e8b-8b0e-f98ff61e0125}-FSK18.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK18.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{321bd115-b507-533e-ad57-728cd41eb180}-FSK6.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\dolby.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{189e4f92-daa6-50b2-af05-d9ad0d8a16b0}-dolby.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\dolby.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\hd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4ef5d950-d892-5765-a1c0-e119d1833390}-hd.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\hd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\sd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{610e22c1-a0a5-5247-9450-96f5aa62f4e1}-sd.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\sd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\stereo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cc00f47e-c584-5f18-9d69-8ecaf42d379a}-stereo.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\stereo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.BasicHome.Overlay.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{58319b78-6be0-5fb4-b1f3-1d6ee9a10740}-ClickfinderProgramGuide.BasicHome.Overlay.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuide.BasicHome.Overlay.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.HiddenMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{00fdda5c-fb88-5320-a2f6-4c11e5018e01}-ClickfinderProgramGuide.HiddenMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuide.HiddenMenu.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{57aed55b-c53a-54d5-95b8-db8476e5b15d}-ClickfinderProgramGuide.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuide.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideCategories.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7a74d9c7-6d78-54f4-b539-22406cae700a}-ClickfinderProgramGuideCategories.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideCategories.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideDetail.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{83040cb8-2e68-547a-b90a-0808ba92547a}-ClickfinderProgramGuideDetail.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideDetail.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideDialogSelect2.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3284f015-f077-5ce3-9dc5-9f73f1442f6e}-ClickfinderProgramGuideDialogSelect2.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideDialogSelect2.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideEpisodePreview.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{75cba160-8b2e-5bd3-a67e-382a88fd1d44}-ClickfinderProgramGuideEpisodePreview.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideEpisodePreview.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideHighlights.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{638e0ca9-84c5-5c5a-8970-b66807d41f66}-ClickfinderProgramGuideHighlights.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideHighlights.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideItems.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fe176231-dc2a-5772-99d2-d3b53962e476}-ClickfinderProgramGuideItems.xml</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideItems.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPGTvWish.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{21e430e9-8b70-5812-b636-738b12286a3b}-ClickfinderPGTvWish.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPGTvWish.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_DetailBG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6132fe1c-a9b6-5b17-8102-c2091449f9f3}-ClickfinderPG_DetailBG.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_DetailBG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_ListBG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8b6823c5-4c65-5355-adb2-c8af10c8d641}-ClickfinderPG_ListBG.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_ListBG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e093486e-4066-58e2-9872-596d6d2ac37c}-ClickfinderPG_R1.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ae8d53a4-674d-54e1-86a2-748428bd5eb5}-ClickfinderPG_R2.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b2cf6b6d-35e2-5a75-b12e-243b9786f2f3}-ClickfinderPG_R3.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b4d0ec29-02cb-5c09-acd4-e9995ca79ee9}-ClickfinderPG_R4.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{bb534f72-5dfa-5320-a40f-b00554dfb14f}-ClickfinderPG_R5.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a7322baf-2dd7-5616-85a4-2ead9079a201}-ClickfinderPG_R6.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_Sep.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c1ca6e2d-a311-5881-a3a6-a5821f16e421}-ClickfinderPG_Sep.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_Sep.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_SepHor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ad5bf43b-e22a-57bf-a117-445d583a252c}-ClickfinderPG_SepHor.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_SepHor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_TopBarBG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{46709499-a08b-55ae-a184-b4a67f148565}-ClickfinderPG_TopBarBG.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_TopBarBG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_overlay.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{99615ac8-f5d6-5275-afff-d785270d898c}-ClickfinderPG_overlay.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_overlay.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_recOnce.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{10c9ba0f-7318-5db9-90b6-854eb112f583}-ClickfinderPG_recOnce.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_recOnce.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_recSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fec9fc88-e0db-5027-b19b-f259bb9b0f12}-ClickfinderPG_recSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_recSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\hover_ClickfinderProgramGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4d89c6d5-6a5f-5521-947e-c132bf737b53}-hover_ClickfinderProgramGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\hover_ClickfinderProgramGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5ed9954e-ef17-5c41-95e9-6930a94a4a07}-FSK0.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2e58bedc-b5f6-5b4c-8b8d-bc6a162c67c3}-FSK12.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK18.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e6c16b8d-e32d-516e-8e7a-922b72f3cc70}-FSK18.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK18.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8e693506-f219-571d-bee4-4eaa1b0e7821}-FSK6.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\dolby.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9c171485-9d7a-5dfd-8dc3-7c453dfe1c82}-dolby.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\dolby.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\hd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{64cd503c-da74-5742-a8af-6b31a1455236}-hd.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\hd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\sd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{88d6ef81-404a-57b7-bbc3-ac11a5577388}-sd.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\sd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\stereo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{af50a198-542f-5d47-899f-693db97712f0}-stereo.png</ZipFileName>
+              <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\stereo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuide.HiddenMenu.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0f327627-6cf4-5603-8442-63af509488f5}-ClickfinderProgramGuide.HiddenMenu.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuide.HiddenMenu.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuide.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6db282c0-a112-5f7f-a2a8-1382eb82cd29}-ClickfinderProgramGuide.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuide.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideCategories.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e3cae3ac-cba1-53cd-9856-c2a6aa801c63}-ClickfinderProgramGuideCategories.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideCategories.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideDetail.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0b14d8e2-4156-5220-b7b6-7659953db315}-ClickfinderProgramGuideDetail.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideDetail.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideDialogSelect2.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6eec73b1-cb43-5368-a6c1-346510cb669e}-ClickfinderProgramGuideDialogSelect2.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideDialogSelect2.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideEpisodePreview.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b39d37e1-5e8d-5f2d-80a2-cb0f772a1c0b}-ClickfinderProgramGuideEpisodePreview.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideEpisodePreview.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideHighlights.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2aae1fc7-635a-5333-befe-7650778b3e4f}-ClickfinderProgramGuideHighlights.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideHighlights.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideItems.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6b54a1d0-12a2-51d5-b33e-e992c51a81e8}-ClickfinderProgramGuideItems.xml</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideItems.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPGTvWish.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5be4de31-3ffe-581d-9dbb-a08d1fdb9049}-ClickfinderPGTvWish.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPGTvWish.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_DetailBG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3bc73486-fb73-5b4d-b27a-f5611d56b785}-ClickfinderPG_DetailBG.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_DetailBG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_ListBG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{32f9fd99-f08d-5b92-9ec1-8b05d3b372d0}-ClickfinderPG_ListBG.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_ListBG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R1.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{32a24d29-799b-5011-a9eb-5fc21b9dee18}-ClickfinderPG_R1.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R1.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R2.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ddb69432-c2f1-5883-9303-65b054247448}-ClickfinderPG_R2.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R2.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R3.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{be23a4a4-1767-5217-8c43-a7dcbd605932}-ClickfinderPG_R3.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R3.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R4.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{43a27e20-f9da-5b16-984f-835f34458da5}-ClickfinderPG_R4.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R4.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R5.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dc9f34ce-f7ab-5ade-9704-171b27330efb}-ClickfinderPG_R5.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R5.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fd75d107-a022-57fd-9358-924e745c4e8d}-ClickfinderPG_R6.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_Sep.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{91794c42-44f9-5f8d-af16-c0113211a191}-ClickfinderPG_Sep.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_Sep.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_SepHor.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c6544a1f-17cc-5413-9466-2ce75a988b42}-ClickfinderPG_SepHor.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_SepHor.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_TopBarBG.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a983d41c-4721-58bf-a306-5b96ebbf57e1}-ClickfinderPG_TopBarBG.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_TopBarBG.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_overlay.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{109cb46b-d247-5a93-b3a5-b7ea1d26d5c5}-ClickfinderPG_overlay.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_overlay.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_recOnce.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f221a959-8ef9-59c0-abc3-9c0e24d48e52}-ClickfinderPG_recOnce.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_recOnce.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_recSeries.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ba8ea4f1-1971-5c01-9c80-031a61489562}-ClickfinderPG_recSeries.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_recSeries.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\hover_ClickfinderProgramGuide.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2bc48a31-22ba-5318-aeb7-f3e42ef7bfcb}-hover_ClickfinderProgramGuide.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\hover_ClickfinderProgramGuide.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK0.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{43fdb542-b731-5706-8cc6-696a1fab14e1}-FSK0.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK0.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK12.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{37116ce8-224c-5dfd-bded-5cb1f6f525ca}-FSK12.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK12.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK18.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4c21e6b8-66cb-5ed1-90ab-d8b829f51dc5}-FSK18.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK18.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK6.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b4eebe48-d94d-55cd-b5cf-d9c2ffdbbfeb}-FSK6.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK6.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\dolby.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ebf78672-357a-53b4-9d58-2ed5d00ab0f4}-dolby.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\dolby.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\hd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{187076e8-8b44-56a6-b864-bc881df657b9}-hd.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\hd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\sd.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{76cf450b-49e1-562b-a24a-9c42021fda8d}-sd.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\sd.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\stereo.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6da8a406-baa2-55c6-8b7a-d5ac78daf5ad}-stereo.png</ZipFileName>
+              <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\stereo.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="d97ebd9c-3549-4c06-a060-90c6b0632c6d" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Setup Wizard for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] v[Version] on your computer.
+It is recommended that you close all other applications before continuing.
+
+Click Next to continue or Cancel to exit Setup.
+              </Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="333cee58-2959-4ca5-963b-03fa0855b872" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value>Status</Value>
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value>Please wait while WorldWeather is being installed</Value>
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="82526a60-4ec1-49d2-a9e3-5c20bb23f470" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Setup Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value>NO</Value>
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>999</Minor>
+          <Build>999</Build>
+          <Revision>999</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Clickfinder ProgramGuide 1.6.4.999 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+      <DependencyItem>
+        <Type>Installer</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>4</Minor>
+          <Build>0</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>1</Major>
+          <Minor>999</Minor>
+          <Build>999</Build>
+          <Revision>999</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Clickfinder ProgramGuide 1.6.4.999 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
+        <Name>Installer</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items />
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>Clickfinder ProgramGuide 1.6.4.999 (MP 1.39)</Name>
+    <Id>c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77</Id>
+    <Author>Scrounger; MediaPortal 1.39 port by gheitmann</Author>
+    <HomePage>https://github.com/gheitmann/ClickfinderProgramGuide</HomePage>
+    <ForumPage>https://forum.team-mediaportal.com/threads/clickfinder-programguide-1-0-0-0-beta.108586/</ForumPage>
+    <UpdateUrl />
+    <Version>
+      <Major>1</Major>
+      <Minor>6</Minor>
+      <Build>4</Build>
+      <Revision>999</Revision>
+    </Version>
+    <ExtensionDescription>Clickfinder ProgramGuide shows the TV Movie/Clickfinder programme guide inside MediaPortal 1.39 (AnyCPU, x86 + x64) with highlights, genre categories, details, episode previews and BasicHome overlay properties. Port of github.com/Scrounger/clickfinder-programguide 1.6.4.0 to the 1.39 assemblies (Core/TVDatabase/TvBusinessLayer/TvPlugin 1.39, enrichEPG 1.6.4.1, .NET 4.7.2, CompatibleVersion 1.39.0.0). The guide data is read from MediaPortal's TV database, so TV Movie EPG Import++ must have imported the TV Movie programme data (table TvMovieProgram); the old Clickfinder database path is only needed for the poster images. Language: German (upstream file); optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.</ExtensionDescription>
+    <VersionDescription>1.6.4.999: MediaPortal 1.39 port of upstream 1.6.4.0. Built AnyCPU against the 1.39 assemblies: ClickfinderProgramGuide.dll 1.6.4.999 (671,744 B), references Core/TVDatabase/TvBusinessLayer/TvPlugin/Utils/Common.Utils/Dialogs 1.39.0.0, Gentle 1.5.0.29113, enrichEPG 1.6.4.1; CompatibleVersion changed from 1.4.0.0 to 1.39.0.0. The old ClickfinderDB.vb (Jet OLEDB) was already fully commented out upstream and is not used; no native 32-bit dependency remains. Settings getters are null-safe so the plugin no longer crashes at startup when the TV server settings/database are unavailable. Runtime tests: x64 client loads the plugin (file version 1.6.4.999, compatible) and initializes StartGuiWindow/HighlightsGuiWindow; x86 client loads it as well. Test clients have no TV Movie programme table, so the BasicHome overlay query logs 'no such table'/SQL error until TV Movie EPG Import++ has imported data; full functionality needs TV Movie EPG Import++ data and Clickfinder images. Bundles enrichEPG 1.6.4.1 (NeverOverwrite) so the plugin also loads without a separate TV Movie EPG Import++ installation of that library.</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation />
+    <ReleaseDate>2026-12-15T00:00:00</ReleaseDate>
+    <Tags>epg,clickfinder,tvmovie,guide,programguide</Tags>
+    <PlatformCompatibility>AnyCPU</PlatformCompatibility>
+    <Location />
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value />
+          <ValueType>File</ValueType>
+          <Description />
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description />
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description />
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description />
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>no</Value>
+          <ValueType>Bool</ValueType>
+          <Description />
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\bin\Release\ClickfinderProgramGuide.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f80d5b34-266e-565f-a87b-241d332e4a73}-ClickfinderProgramGuide.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\ClickfinderProgramGuide.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>NeverOverwrite</UpdateOption>
+        <LocalFileName>..\External\enrichEPG.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{58e32e52-fd69-5042-bca7-ec4e7317057b}-enrichEPG.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\enrichEPG.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\language\ClickfinderPG\de.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fd0c3dd5-f4e6-5d48-a9ea-915b190f067e}-de.xml</ZipFileName>
+        <DestinationFilename>%Language%\ClickfinderPG\de.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuide.HiddenMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f6104a08-4d2f-50c3-8e8b-e03345e04881}-ClickfinderProgramGuide.HiddenMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuide.HiddenMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuide.window.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5661cdfa-a6f5-559c-93d0-81709891a041}-ClickfinderProgramGuide.window.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuide.window.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuide.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ecd68f3c-aa84-533b-bc6f-f213e4adc76a}-ClickfinderProgramGuide.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuide.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideCategories.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b2b30897-6d1c-5633-a409-5d7d71817ac1}-ClickfinderProgramGuideCategories.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideCategories.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideDetail.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e79254fc-6ec6-51e5-ac93-d2176e193863}-ClickfinderProgramGuideDetail.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideDetail.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideDialogSelect2.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{81d1a5a5-6a4f-5ae6-b0f8-2606c23a2463}-ClickfinderProgramGuideDialogSelect2.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideDialogSelect2.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideEpisodePreview.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9ba1c532-8546-5722-afb2-00efd7f4e508}-ClickfinderProgramGuideEpisodePreview.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideEpisodePreview.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideHighlights.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d8da6947-49c0-5b19-953d-ea8bdc0f8be5}-ClickfinderProgramGuideHighlights.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideHighlights.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideItems.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{89191542-9410-5ca7-8418-df2a955e0cca}-ClickfinderProgramGuideItems.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideItems.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\ClickfinderProgramGuideSetting.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{35beb827-1380-5d08-889e-28533b469609}-ClickfinderProgramGuideSetting.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\ClickfinderProgramGuideSetting.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPGTvWish.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bc03450f-2322-53ec-b0fe-f48d35a3cf54}-ClickfinderPGTvWish.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPGTvWish.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1f535841-118d-510d-b1c6-addd82d92b6c}-ClickfinderPG_R1.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2b05097d-9a04-5239-9c4b-437b32135914}-ClickfinderPG_R2.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e458c402-abc7-50d2-96a8-7fc00ddf02e9}-ClickfinderPG_R3.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8108f267-b949-5931-beb5-f37b4b69a928}-ClickfinderPG_R4.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{16cb3a0a-e90a-5c80-ad56-40182ffacd3a}-ClickfinderPG_R5.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_R6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ca788b44-3f23-567a-98ef-92e632dd3c11}-ClickfinderPG_R6.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_R6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_recOnce.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d2313680-52f6-515b-af1d-b01da0625114}-ClickfinderPG_recOnce.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_recOnce.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\ClickfinderPG_recSeries.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7e6e8b4e-b8cb-5623-8d5a-9f6f50606d43}-ClickfinderPG_recSeries.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\ClickfinderPG_recSeries.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\hover_ClickfinderProgramGuide.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{686ad411-12a9-57be-abec-304019ea7cbb}-hover_ClickfinderProgramGuide.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\hover_ClickfinderProgramGuide.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\icon_ClickfinderProgramGuide.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{480f7027-e950-54a6-801f-1151e1fd3fa0}-icon_ClickfinderProgramGuide.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\icon_ClickfinderProgramGuide.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\panel_Clickfinder ProgramGuide.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2d4dacef-863a-5335-b674-f6c2cde27946}-panel_Clickfinder ProgramGuide.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\panel_Clickfinder ProgramGuide.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{37433353-783d-59ba-8994-9b8792998b8d}-FSK0.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a72105ee-f029-5de5-b8c9-1764351077e7}-FSK12.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK18.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{939a27fd-a3ac-5e8b-8b0e-f98ff61e0125}-FSK18.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK18.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\FSK6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{321bd115-b507-533e-ad57-728cd41eb180}-FSK6.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\FSK6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\dolby.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{189e4f92-daa6-50b2-af05-d9ad0d8a16b0}-dolby.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\dolby.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\hd.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4ef5d950-d892-5765-a1c0-e119d1833390}-hd.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\hd.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\sd.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{610e22c1-a0a5-5247-9450-96f5aa62f4e1}-sd.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\sd.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\Titan\Media\Logos\ClickfinderPG\stereo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cc00f47e-c584-5f18-9d69-8ecaf42d379a}-stereo.png</ZipFileName>
+        <DestinationFilename>%Skin%\Titan\Media\Logos\ClickfinderPG\stereo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.BasicHome.Overlay.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{58319b78-6be0-5fb4-b1f3-1d6ee9a10740}-ClickfinderProgramGuide.BasicHome.Overlay.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuide.BasicHome.Overlay.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.HiddenMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{00fdda5c-fb88-5320-a2f6-4c11e5018e01}-ClickfinderProgramGuide.HiddenMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuide.HiddenMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuide.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{57aed55b-c53a-54d5-95b8-db8476e5b15d}-ClickfinderProgramGuide.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuide.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideCategories.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7a74d9c7-6d78-54f4-b539-22406cae700a}-ClickfinderProgramGuideCategories.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideCategories.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideDetail.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{83040cb8-2e68-547a-b90a-0808ba92547a}-ClickfinderProgramGuideDetail.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideDetail.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideDialogSelect2.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3284f015-f077-5ce3-9dc5-9f73f1442f6e}-ClickfinderProgramGuideDialogSelect2.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideDialogSelect2.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideEpisodePreview.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{75cba160-8b2e-5bd3-a67e-382a88fd1d44}-ClickfinderProgramGuideEpisodePreview.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideEpisodePreview.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideHighlights.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{638e0ca9-84c5-5c5a-8970-b66807d41f66}-ClickfinderProgramGuideHighlights.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideHighlights.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\ClickfinderProgramGuideItems.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fe176231-dc2a-5772-99d2-d3b53962e476}-ClickfinderProgramGuideItems.xml</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\ClickfinderProgramGuideItems.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPGTvWish.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{21e430e9-8b70-5812-b636-738b12286a3b}-ClickfinderPGTvWish.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPGTvWish.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_DetailBG.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6132fe1c-a9b6-5b17-8102-c2091449f9f3}-ClickfinderPG_DetailBG.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_DetailBG.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_ListBG.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8b6823c5-4c65-5355-adb2-c8af10c8d641}-ClickfinderPG_ListBG.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_ListBG.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e093486e-4066-58e2-9872-596d6d2ac37c}-ClickfinderPG_R1.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ae8d53a4-674d-54e1-86a2-748428bd5eb5}-ClickfinderPG_R2.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b2cf6b6d-35e2-5a75-b12e-243b9786f2f3}-ClickfinderPG_R3.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b4d0ec29-02cb-5c09-acd4-e9995ca79ee9}-ClickfinderPG_R4.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{bb534f72-5dfa-5320-a40f-b00554dfb14f}-ClickfinderPG_R5.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_R6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a7322baf-2dd7-5616-85a4-2ead9079a201}-ClickfinderPG_R6.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_R6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_Sep.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c1ca6e2d-a311-5881-a3a6-a5821f16e421}-ClickfinderPG_Sep.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_Sep.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_SepHor.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ad5bf43b-e22a-57bf-a117-445d583a252c}-ClickfinderPG_SepHor.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_SepHor.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_TopBarBG.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{46709499-a08b-55ae-a184-b4a67f148565}-ClickfinderPG_TopBarBG.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_TopBarBG.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_overlay.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{99615ac8-f5d6-5275-afff-d785270d898c}-ClickfinderPG_overlay.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_overlay.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_recOnce.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{10c9ba0f-7318-5db9-90b6-854eb112f583}-ClickfinderPG_recOnce.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_recOnce.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\ClickfinderPG_recSeries.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fec9fc88-e0db-5027-b19b-f259bb9b0f12}-ClickfinderPG_recSeries.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\ClickfinderPG_recSeries.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\hover_ClickfinderProgramGuide.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4d89c6d5-6a5f-5521-947e-c132bf737b53}-hover_ClickfinderProgramGuide.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\hover_ClickfinderProgramGuide.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5ed9954e-ef17-5c41-95e9-6930a94a4a07}-FSK0.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2e58bedc-b5f6-5b4c-8b8d-bc6a162c67c3}-FSK12.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK18.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e6c16b8d-e32d-516e-8e7a-922b72f3cc70}-FSK18.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK18.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\FSK6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8e693506-f219-571d-bee4-4eaa1b0e7821}-FSK6.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\FSK6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\dolby.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9c171485-9d7a-5dfd-8dc3-7c453dfe1c82}-dolby.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\dolby.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\hd.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{64cd503c-da74-5742-a8af-6b31a1455236}-hd.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\hd.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\sd.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{88d6ef81-404a-57b7-bbc3-ac11a5577388}-sd.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\sd.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\StreamedMP\Media\Logos\ClickfinderPG\stereo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{af50a198-542f-5d47-899f-693db97712f0}-stereo.png</ZipFileName>
+        <DestinationFilename>%Skin%\StreamedMP\Media\Logos\ClickfinderPG\stereo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuide.HiddenMenu.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0f327627-6cf4-5603-8442-63af509488f5}-ClickfinderProgramGuide.HiddenMenu.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuide.HiddenMenu.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuide.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6db282c0-a112-5f7f-a2a8-1382eb82cd29}-ClickfinderProgramGuide.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuide.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideCategories.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e3cae3ac-cba1-53cd-9856-c2a6aa801c63}-ClickfinderProgramGuideCategories.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideCategories.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideDetail.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0b14d8e2-4156-5220-b7b6-7659953db315}-ClickfinderProgramGuideDetail.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideDetail.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideDialogSelect2.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6eec73b1-cb43-5368-a6c1-346510cb669e}-ClickfinderProgramGuideDialogSelect2.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideDialogSelect2.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideEpisodePreview.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b39d37e1-5e8d-5f2d-80a2-cb0f772a1c0b}-ClickfinderProgramGuideEpisodePreview.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideEpisodePreview.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideHighlights.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2aae1fc7-635a-5333-befe-7650778b3e4f}-ClickfinderProgramGuideHighlights.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideHighlights.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\ClickfinderProgramGuideItems.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6b54a1d0-12a2-51d5-b33e-e992c51a81e8}-ClickfinderProgramGuideItems.xml</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\ClickfinderProgramGuideItems.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPGTvWish.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5be4de31-3ffe-581d-9dbb-a08d1fdb9049}-ClickfinderPGTvWish.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPGTvWish.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_DetailBG.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3bc73486-fb73-5b4d-b27a-f5611d56b785}-ClickfinderPG_DetailBG.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_DetailBG.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_ListBG.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{32f9fd99-f08d-5b92-9ec1-8b05d3b372d0}-ClickfinderPG_ListBG.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_ListBG.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R1.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{32a24d29-799b-5011-a9eb-5fc21b9dee18}-ClickfinderPG_R1.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R1.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R2.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ddb69432-c2f1-5883-9303-65b054247448}-ClickfinderPG_R2.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R2.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R3.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{be23a4a4-1767-5217-8c43-a7dcbd605932}-ClickfinderPG_R3.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R3.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R4.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{43a27e20-f9da-5b16-984f-835f34458da5}-ClickfinderPG_R4.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R4.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R5.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dc9f34ce-f7ab-5ade-9704-171b27330efb}-ClickfinderPG_R5.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R5.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_R6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fd75d107-a022-57fd-9358-924e745c4e8d}-ClickfinderPG_R6.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_R6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_Sep.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{91794c42-44f9-5f8d-af16-c0113211a191}-ClickfinderPG_Sep.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_Sep.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_SepHor.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c6544a1f-17cc-5413-9466-2ce75a988b42}-ClickfinderPG_SepHor.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_SepHor.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_TopBarBG.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a983d41c-4721-58bf-a306-5b96ebbf57e1}-ClickfinderPG_TopBarBG.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_TopBarBG.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_overlay.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{109cb46b-d247-5a93-b3a5-b7ea1d26d5c5}-ClickfinderPG_overlay.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_overlay.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_recOnce.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f221a959-8ef9-59c0-abc3-9c0e24d48e52}-ClickfinderPG_recOnce.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_recOnce.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\ClickfinderPG_recSeries.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ba8ea4f1-1971-5c01-9c80-031a61489562}-ClickfinderPG_recSeries.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\ClickfinderPG_recSeries.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\hover_ClickfinderProgramGuide.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2bc48a31-22ba-5318-aeb7-f3e42ef7bfcb}-hover_ClickfinderProgramGuide.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\hover_ClickfinderProgramGuide.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK0.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{43fdb542-b731-5706-8cc6-696a1fab14e1}-FSK0.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK0.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK12.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{37116ce8-224c-5dfd-bded-5cb1f6f525ca}-FSK12.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK12.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK18.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4c21e6b8-66cb-5ed1-90ab-d8b829f51dc5}-FSK18.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK18.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\FSK6.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{b4eebe48-d94d-55cd-b5cf-d9c2ffdbbfeb}-FSK6.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\FSK6.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\dolby.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ebf78672-357a-53b4-9d58-2ed5d00ab0f4}-dolby.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\dolby.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\hd.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{187076e8-8b44-56a6-b864-bc881df657b9}-hd.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\hd.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\sd.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{76cf450b-49e1-562b-a24a-9c42021fda8d}-sd.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\sd.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\Clickfinder ProgramGuide\MediaPortal\Skin\DefaultWide\Media\Logos\ClickfinderPG\stereo.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6da8a406-baa2-55c6-8b7a-d5ac78daf5ad}-stereo.png</ZipFileName>
+        <DestinationFilename>%Skin%\DefaultWide\Media\Logos\ClickfinderPG\stereo.png</DestinationFilename>
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

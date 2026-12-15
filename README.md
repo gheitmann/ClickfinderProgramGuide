@@ -1,0 +1,61 @@
+# Clickfinder ProgramGuide — MediaPortal 1.39 port
+
+Unofficial MediaPortal 1.39 port of **Clickfinder ProgramGuide** by Scrounger
+(upstream: <https://github.com/Scrounger/clickfinder-programguide>, HEAD of 12 February 2014,
+version 1.6.4.0).
+
+| Item | Value |
+|---|---|
+| Port version | 1.6.4.999 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
+| Package | `dist/ClickfinderProgramGuide-1.6.4.999-MP139.mpe1` — 98 payload entries, 11,247,337 B, SHA-256 `8157003fd68d9f65678b967a98bcdf12c3207653aabea02adefa67f43f344133` |
+| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 671,744 B, AssemblyVersion 1.6.4.999, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
+| Main payload | `%Plugins%\Windows\ClickfinderProgramGuide.dll`, `%Plugins%\Windows\enrichEPG.dll` (1.6.4.1, `NeverOverwrite`), `%Language%\ClickfinderPG\de.xml` |
+| Optional group | "Legacy skin files" (default off): the 2014 skin files for Titan, StreamedMP and DefaultWide under `%Skin%\<Skin>\` |
+| Requirements | MediaPortal 1.39 (x86 or x64); TV Movie EPG Import++ must have imported TV Movie programme data (`TvMovieProgram` table in the TV database). The Clickfinder database path (`tvdaten.mdb`) is only used for poster images. |
+
+## What was changed for 1.39
+
+- `Clickfinder ProgramGuide.vbproj`: target framework v4.0 → v4.7.2, MP references reduced to the 1.39
+  assemblies (`Core`, `Dialogs`, `Utils`, `Common.Utils`, `Databases`, `TVDatabase`, `TvBusinessLayer`,
+  `TvControl`, `TvLibrary.Interfaces`, `TvPlugin` 1.39.0.0, Gentle 1.5.0.29113), removed the obsolete
+  `WindowPlugins` and `Configuration.exe` references, reference to `External\enrichEPG.dll` (1.6.4.1).
+- `My Project/AssemblyInfo.vb`: `CompatibleVersion("1.4.0.0", …)` → `"1.39.0.0"`, version 1.6.4.999.
+- `Class/CPGsettings.vb`: all `Setting` getters are null-safe (return type defaults when a setting was not
+  loaded, e.g. TV server/database unavailable) so `PreInit()` no longer throws `NullReferenceException`.
+  This does not change behaviour when the settings load normally.
+- The old `ClickfinderDB.vb` (Microsoft Jet OLEDB 4.0) is **already fully commented out upstream**; the
+  current plugin reads the guide from MediaPortal's TV database via `enrichEPG`/TvBusinessLayer, so there
+  is no 32-bit Jet native dependency left. The former "blocked by 32-bit Jet" classification was based
+  on the old code and is obsolete.
+- No source changes were needed in the GUI windows; the VB code compiles against 1.39 as-is after the
+  reference/compat update.
+
+## Build and package
+
+```powershell
+python tools\build.py            # VS BuildTools MSBuild, refasm path C:\OpenCode\mp-tools\refasm\pkg\build
+python tools\build_template.py   # packaging\template.xml
+MpeIndex.exe packaging\template.xml packaging\indexed.xml
+python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.999-MP139.mpe1 + .sha256
+```
+
+## Runtime test (MediaPortal 1.39, .NET 4.7.2)
+
+| Client | Result |
+|---|---|
+| x64 portable client | `PluginManager: '…\Plugins\windows\ClickfinderProgramGuide.dll' file version: 1.6.4.999`; plugin loaded and initialized; `Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init` and `HighlightsGuiWindow init` after opening window ID 165654465; no compatibility/type-load errors |
+| x86 portable client | `PluginManager: … file version: 1.6.4.999`; plugin loaded, `PreInit` ran without exception |
+| Sandbox install/uninstall probe | 98 payload entries installed and removed, 0 leftover files, 0 changed pre-existing files |
+
+Known limits in the test clients: they contain no TV Movie programme table, so the BasicHome overlay
+query logs a SQL error (`TvMovieProgram` missing) and the plugin's "Clickfinder database offline" path is
+not exercised beyond startup. A full guide test needs a TV database populated by TV Movie EPG Import++
+and the Clickfinder image/database folder. `TvdbLib 0.8.8.0` is still 32-bit-only upstream and is not
+shipped in the package; the optional TheTVDB enrichment of `enrichEPG` is therefore not usable in the x64
+client (TV guide display itself does not use it).
+
+## Credits
+
+Original plugin: Scrounger, <https://github.com/Scrounger/clickfinder-programguide> (see `NOTICE.md`).
+`External/enrichEPG.dll` is version 1.6.4.1 from the official TV Movie EPG Import++ repository
+(<https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP>).

@@ -1,4 +1,4 @@
-﻿Imports MediaPortal.GUI.Library
+Imports MediaPortal.GUI.Library
 Imports TvDatabase
 Imports TvPlugin
 Imports MediaPortal.Dialogs
@@ -112,7 +112,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property OverviewShowMoviesAfter() As Double
             Get
-                Return m_OverviewShowMoviesAfter.Value
+                Return If(m_OverviewShowMoviesAfter Is Nothing, 0.0, m_OverviewShowMoviesAfter.Value)
             End Get
             Set(ByVal value As Double)
                 m_OverviewShowMoviesAfter.Value = value
@@ -120,7 +120,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverviewShowHighlightsAfter() As Double
             Get
-                Return m_OverviewShowHighlightsAfter.Value
+                Return If(m_OverviewShowHighlightsAfter Is Nothing, 0.0, m_OverviewShowHighlightsAfter.Value)
             End Get
             Set(ByVal value As Double)
                 m_OverviewShowHighlightsAfter.Value = value
@@ -128,7 +128,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverviewHighlightsMinRuntime() As Long
             Get
-                Return m_OverviewHighlightsMinRuntime.Value
+                Return If(m_OverviewHighlightsMinRuntime Is Nothing, 0L, m_OverviewHighlightsMinRuntime.Value)
             End Get
             Set(ByVal value As Long)
                 m_OverviewHighlightsMinRuntime.Value = value
@@ -136,7 +136,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverviewShowLocalMovies() As Boolean
             Get
-                Return m_OverviewShowLocalMovies.Value
+                Return If(m_OverviewShowLocalMovies Is Nothing, False, m_OverviewShowLocalMovies.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_OverviewShowLocalMovies.Value = value
@@ -144,7 +144,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverviewMaxDays() As Double
             Get
-                Return m_OverviewMaxDays.Value
+                Return If(m_OverviewMaxDays Is Nothing, 0.0, m_OverviewMaxDays.Value)
             End Get
             Set(ByVal value As Double)
                 m_OverviewMaxDays.Value = value
@@ -152,7 +152,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverviewShowTagesTipp() As Boolean
             Get
-                Return m_OverviewShowTagesTipp.Value
+                Return If(m_OverviewShowTagesTipp Is Nothing, False, m_OverviewShowTagesTipp.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_OverviewShowTagesTipp.Value = value
@@ -160,7 +160,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverviewMovieSort() As String
             Get
-                Return m_OverviewMovieSort.Value
+                Return If(m_OverviewMovieSort Is Nothing, "", m_OverviewMovieSort.Value)
             End Get
             Set(ByVal value As String)
                 m_OverviewMovieSort.Value = value
@@ -169,7 +169,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property StandardTvGroup() As String
             Get
-                Return m_StandardTvGroup.Value
+                Return If(m_StandardTvGroup Is Nothing, "", m_StandardTvGroup.Value)
             End Get
             Set(ByVal value As String)
                 m_StandardTvGroup.Value = value
@@ -177,7 +177,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property QuickTvGroup1() As String
             Get
-                Return m_QuickTvGroup1.Value
+                Return If(m_QuickTvGroup1 Is Nothing, "", m_QuickTvGroup1.Value)
             End Get
             Set(ByVal value As String)
                 m_QuickTvGroup1.Value = value
@@ -185,7 +185,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property QuickTvGroup2() As String
             Get
-                Return m_QuickTvGroup2.Value
+                Return If(m_QuickTvGroup2 Is Nothing, "", m_QuickTvGroup2.Value)
             End Get
             Set(ByVal value As String)
                 m_QuickTvGroup2.Value = value
@@ -195,7 +195,7 @@ Namespace ClickfinderProgramGuide
         
         Friend Shared Property pluginClickfinderProgramGuide() As Boolean
             Get
-                Return m_pluginClickfinderProgramGuide.Value
+                Return If(m_pluginClickfinderProgramGuide Is Nothing, False, m_pluginClickfinderProgramGuide.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_pluginClickfinderProgramGuide.Value = value
@@ -204,7 +204,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property PreviewMaxDays() As Integer
             Get
-                Return m_PreviewMaxDays.Value
+                Return If(m_PreviewMaxDays Is Nothing, 0, m_PreviewMaxDays.Value)
             End Get
             Set(ByVal value As Integer)
                 m_PreviewMaxDays.Value = value
@@ -212,7 +212,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property PreviewMinTvMovieRating() As Integer
             Get
-                Return m_PreviewMinTvMovieRating.Value
+                Return If(m_PreviewMinTvMovieRating Is Nothing, 0, m_PreviewMinTvMovieRating.Value)
             End Get
             Set(ByVal value As Integer)
                 m_PreviewMinTvMovieRating.Value = value
@@ -224,7 +224,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property ItemsShowLocalMovies() As Boolean
             Get
-                Return m_ItemsShowLocalMovies.Value
+                Return If(m_ItemsShowLocalMovies Is Nothing, False, m_ItemsShowLocalMovies.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_ItemsShowLocalMovies.Value = value
@@ -232,7 +232,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property ItemsShowLocalSeries() As Boolean
             Get
-                Return m_ItemsShowLocalSeries.Value
+                Return If(m_ItemsShowLocalSeries Is Nothing, False, m_ItemsShowLocalSeries.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_ItemsShowLocalSeries.Value = value
@@ -241,7 +241,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property RemberSortedBy() As Boolean
             Get
-                Return m_RemberSortedBy.Value
+                Return If(m_RemberSortedBy Is Nothing, False, m_RemberSortedBy.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_RemberSortedBy.Value = value
@@ -250,7 +250,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property PrimeTime() As Date
             Get
-                Return m_PrimeTime.Value
+                Return If(m_PrimeTime Is Nothing, Date.MinValue, m_PrimeTime.Value)
             End Get
             Set(ByVal value As Date)
                 m_PrimeTime.Value = value
@@ -258,7 +258,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property LateTime() As Date
             Get
-                Return m_LateTime.Value
+                Return If(m_LateTime Is Nothing, Date.MinValue, m_LateTime.Value)
             End Get
             Set(ByVal value As Date)
                 m_LateTime.Value = value
@@ -266,7 +266,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property UseSportLogos() As Boolean
             Get
-                Return m_UseSportLogos.Value
+                Return If(m_UseSportLogos Is Nothing, False, m_UseSportLogos.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_UseSportLogos.Value = value
@@ -274,7 +274,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property EpisodenScanner() As String
             Get
-                Return m_EpisodenScanner.Value
+                Return If(m_EpisodenScanner Is Nothing, "", m_EpisodenScanner.Value)
             End Get
             Set(ByVal value As String)
                 m_EpisodenScanner.Value = value
@@ -283,7 +283,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property ClickfinderDatabasePath() As String
             Get
-                Return m_ClickfinderDatabasePath.Value
+                Return If(m_ClickfinderDatabasePath Is Nothing, "", m_ClickfinderDatabasePath.Value)
             End Get
             Set(ByVal value As String)
                 m_ClickfinderDatabasePath.Value = value
@@ -291,7 +291,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property ClickfinderImagePath() As String
             Get
-                Return m_ClickfinderImagePath.Value
+                Return If(m_ClickfinderImagePath Is Nothing, "", m_ClickfinderImagePath.Value)
             End Get
             Set(ByVal value As String)
                 m_ClickfinderImagePath.Value = value
@@ -299,7 +299,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property ClickfinderPluginName() As String
             Get
-                Return m_ClickfinderPluginName.Value
+                Return If(m_ClickfinderPluginName Is Nothing, "", m_ClickfinderPluginName.Value)
             End Get
             Set(ByVal value As String)
                 m_ClickfinderPluginName.Value = value
@@ -307,7 +307,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property ClickfinderDebugMode() As Boolean
             Get
-                Return m_ClickfinderDebugMode.Value
+                Return If(m_ClickfinderDebugMode Is Nothing, False, m_ClickfinderDebugMode.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_ClickfinderDebugMode.Value = value
@@ -315,7 +315,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property ClickfinderStartGui() As String
             Get
-                Return m_ClickfinderStartGui.Value
+                Return If(m_ClickfinderStartGui Is Nothing, "", m_ClickfinderStartGui.Value)
             End Get
             Set(ByVal value As String)
                 m_ClickfinderStartGui.Value = value
@@ -326,7 +326,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property CategorieShowLocalMovies() As Boolean
             Get
-                Return m_CategorieShowLocalMovies.Value
+                Return If(m_CategorieShowLocalMovies Is Nothing, False, m_CategorieShowLocalMovies.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_CategorieShowLocalMovies.Value = value
@@ -334,7 +334,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property CategorieShowLocalSeries() As Boolean
             Get
-                Return m_CategorieShowLocalSeries.Value
+                Return If(m_CategorieShowLocalSeries Is Nothing, False, m_CategorieShowLocalSeries.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_CategorieShowLocalSeries.Value = value
@@ -343,7 +343,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property DetailUseSeriesDescribtion() As Boolean
             Get
-                Return m_DetailUseSeriesDescribtion.Value
+                Return If(m_DetailUseSeriesDescribtion Is Nothing, False, m_DetailUseSeriesDescribtion.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_DetailUseSeriesDescribtion.Value = value
@@ -351,7 +351,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property DetailSeriesImage() As String
             Get
-                Return m_DetailSeriesImage.Value
+                Return If(m_DetailSeriesImage Is Nothing, "", m_DetailSeriesImage.Value)
             End Get
             Set(ByVal value As String)
                 m_DetailSeriesImage.Value = value
@@ -360,7 +360,7 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared Property OverlayMoviesEnabled() As Boolean
             Get
-                Return m_OverlayMoviesEnabled.Value
+                Return If(m_OverlayMoviesEnabled Is Nothing, False, m_OverlayMoviesEnabled.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_OverlayMoviesEnabled.Value = value
@@ -368,7 +368,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayTime() As String
             Get
-                Return m_OverlayTime.Value
+                Return If(m_OverlayTime Is Nothing, "", m_OverlayTime.Value)
             End Get
             Set(ByVal value As String)
                 m_OverlayTime.Value = value
@@ -376,7 +376,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlaySeriesEnabled() As Boolean
             Get
-                Return m_OverlaySeriesEnabled.Value
+                Return If(m_OverlaySeriesEnabled Is Nothing, False, m_OverlaySeriesEnabled.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_OverlaySeriesEnabled.Value = value
@@ -384,7 +384,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayShowTagesTipp() As Boolean
             Get
-                Return m_OverlayShowTagesTipp.Value
+                Return If(m_OverlayShowTagesTipp Is Nothing, False, m_OverlayShowTagesTipp.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_OverlayShowTagesTipp.Value = value
@@ -392,7 +392,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayMovieSort() As String
             Get
-                Return m_OverlayMovieSort.Value
+                Return If(m_OverlayMovieSort Is Nothing, "", m_OverlayMovieSort.Value)
             End Get
             Set(ByVal value As String)
                 m_OverlayMovieSort.Value = value
@@ -400,7 +400,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayMovieLimit() As Integer
             Get
-                Return m_OverlayMovieLimit.Value
+                Return If(m_OverlayMovieLimit Is Nothing, 0, m_OverlayMovieLimit.Value)
             End Get
             Set(ByVal value As Integer)
                 m_OverlayMovieLimit.Value = value
@@ -408,7 +408,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayShowLocalMovies() As Boolean
             Get
-                Return m_OverlayShowLocalMovies.Value
+                Return If(m_OverlayShowLocalMovies Is Nothing, False, m_OverlayShowLocalMovies.Value)
             End Get
             Set(ByVal value As Boolean)
                 m_OverlayShowLocalMovies.Value = value
@@ -416,7 +416,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayTvGroup() As String
             Get
-                Return m_OverlayTvGroup.Value
+                Return If(m_OverlayTvGroup Is Nothing, "", m_OverlayTvGroup.Value)
             End Get
             Set(ByVal value As String)
                 m_OverlayTvGroup.Value = value
@@ -424,7 +424,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared Property OverlayUpdateTimer() As Integer
             Get
-                Return m_OverlayUpdateTimer.Value
+                Return If(m_OverlayUpdateTimer Is Nothing, 0, m_OverlayUpdateTimer.Value)
             End Get
             Set(ByVal value As Integer)
                 m_OverlayUpdateTimer.Value = value
@@ -464,53 +464,53 @@ Namespace ClickfinderProgramGuide
 
         Friend Shared ReadOnly Property TvMovieImportTvSeriesInfos() As Boolean
             Get
-                Return m_TvMovieImportTvSeriesInfos.Value
+                Return If(m_TvMovieImportTvSeriesInfos Is Nothing, False, m_TvMovieImportTvSeriesInfos.Value)
             End Get
         End Property
         Friend Shared ReadOnly Property TvMovieImportVideoDatabaseInfos() As Boolean
             Get
-                Return m_TvMovieImportVideoDatabaseInfos.Value
+                Return If(m_TvMovieImportVideoDatabaseInfos Is Nothing, False, m_TvMovieImportVideoDatabaseInfos.Value)
             End Get
 
         End Property
         Friend Shared ReadOnly Property TvMovieImportMovingPicturesInfos() As Boolean
             Get
-                Return m_TvMovieImportMovingPicturesInfos.Value
+                Return If(m_TvMovieImportMovingPicturesInfos Is Nothing, False, m_TvMovieImportMovingPicturesInfos.Value)
             End Get
 
         End Property
         Friend Shared ReadOnly Property TvMovieUseTheTvDb() As Boolean
             Get
-                Return m_TvMovieUseTheTvDb.Value
+                Return If(m_TvMovieUseTheTvDb Is Nothing, False, m_TvMovieUseTheTvDb.Value)
             End Get
 
         End Property
         Friend Shared ReadOnly Property TvMovieEnabled() As Boolean
             Get
-                Return m_TvMovieEnabled.Value
+                Return If(m_TvMovieEnabled Is Nothing, False, m_TvMovieEnabled.Value)
             End Get
 
         End Property
         Friend Shared ReadOnly Property TvMovieLastUpdate() As Date
             Get
-                Return m_TvMovieLastUpdate.Value
+                Return If(m_TvMovieLastUpdate Is Nothing, Date.MinValue, m_TvMovieLastUpdate.Value)
             End Get
 
         End Property
         Friend Shared ReadOnly Property TvMovieImportIsRunning() As Boolean
             Get
-                Return m_TvMovieImportIsRunning.Value
+                Return If(m_TvMovieImportIsRunning Is Nothing, False, m_TvMovieImportIsRunning.Value)
             End Get
 
         End Property
         Friend Shared ReadOnly Property TvMovieMPDatabase() As String
             Get
-                Return m_TvMovieMPDatabase.Value
+                Return If(m_TvMovieMPDatabase Is Nothing, "", m_TvMovieMPDatabase.Value)
             End Get
         End Property
         Friend Shared Property ClickfinderDataAvailable() As Boolean
             Get
-                Return CBool(m_ClickfinderDataAvailable.Value)
+                Return If(m_ClickfinderDataAvailable Is Nothing, False, CBool(m_ClickfinderDataAvailable.Value))
             End Get
             Set(ByVal value As Boolean)
                 m_ClickfinderDataAvailable.Value = value
@@ -518,7 +518,7 @@ Namespace ClickfinderProgramGuide
         End Property
         Friend Shared ReadOnly Property pluginTvWishList() As Boolean
             Get
-                Return m_pluginTvWishList.Value
+                Return If(m_pluginTvWishList Is Nothing, False, m_pluginTvWishList.Value)
             End Get
         End Property
 
