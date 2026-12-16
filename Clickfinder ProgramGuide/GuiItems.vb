@@ -431,11 +431,14 @@ Namespace ClickfinderProgramGuide
 #Region "Functions"
 
         Friend Shared Function GetSqlCPGFilterString(ByVal TvGroupFilter As String, ByVal ShowLocalMovies As Boolean, ByVal ShowLocalSeries As Boolean, ByVal MinRuntime As Integer) As String
-            '#CPGFilter vorbereiten
-            Dim _CPGFilter As New StringBuilder("(SELECT groupmap.idgroup FROM mptvdb.groupmap Inner join mptvdb.channelgroup ON groupmap.idgroup = channelgroup.idGroup WHERE groupmap.idchannel = program.idchannel and channelgroup.groupName = '#FilterTvGroup')")
-
-            'TvGroup Filter setzen
-            _CPGFilter.Replace("#FilterTvGroup", TvGroupFilter)
+            '#CPGFilter vorbereiten (leer oder "All Channels" = kein Gruppenfilter)
+            Dim _CPGFilter As New StringBuilder("1=1")
+            Dim _TvGroup As String = If(TvGroupFilter, String.Empty).Trim()
+            If _TvGroup.Length > 0 AndAlso Not String.Equals(_TvGroup, "All Channels", StringComparison.OrdinalIgnoreCase) Then
+                _CPGFilter = New StringBuilder("(SELECT groupmap.idgroup FROM mptvdb.groupmap Inner join mptvdb.channelgroup ON groupmap.idgroup = channelgroup.idGroup WHERE groupmap.idchannel = program.idchannel and channelgroup.groupName = '#FilterTvGroup')")
+                'TvGroup Filter setzen
+                _CPGFilter.Replace("#FilterTvGroup", _TvGroup.Replace("'", "''"))
+            End If
 
             'Categorie MinRuntime
             If MinRuntime > 0 Then _CPGFilter.Append(String.Format(" AND TIMESTAMPDIFF(MINUTE,program.starttime, program.endtime) > {0}", _

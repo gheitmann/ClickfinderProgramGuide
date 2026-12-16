@@ -19,7 +19,7 @@
           <Revision>999</Revision>
         </MaxVersion>
         <WarnOnly>true</WarnOnly>
-        <Message>Clickfinder ProgramGuide 1.6.4.1001 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
+        <Message>Clickfinder ProgramGuide 1.6.4.1002 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
         <Name>MediaPortal</Name>
         <Condition>None</Condition>
       </DependencyItem>
@@ -39,7 +39,7 @@
           <Revision>999</Revision>
         </MaxVersion>
         <WarnOnly>true</WarnOnly>
-        <Message>Clickfinder ProgramGuide 1.6.4.1001 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
+        <Message>Clickfinder ProgramGuide 1.6.4.1002 targets MediaPortal 1.39. Other MP1 releases are unverified.</Message>
         <Name>Installer</Name>
         <Condition>None</Condition>
       </DependencyItem>
@@ -152,7 +152,7 @@ Click Next to continue or Cancel to exit Setup.
     </Items>
   </Sections>
   <GeneralInfo>
-    <Name>Clickfinder ProgramGuide 1.6.4.1001 (MP 1.39)</Name>
+    <Name>Clickfinder ProgramGuide 1.6.4.1002 (MP 1.39)</Name>
     <Id>c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77</Id>
     <Author>Scrounger; MediaPortal 1.39 port by gheitmann</Author>
     <HomePage>https://github.com/gheitmann/ClickfinderProgramGuide</HomePage>
@@ -162,13 +162,13 @@ Click Next to continue or Cancel to exit Setup.
       <Major>1</Major>
       <Minor>6</Minor>
       <Build>4</Build>
-      <Revision>1001</Revision>
+      <Revision>1002</Revision>
     </Version>
     <ExtensionDescription>Clickfinder ProgramGuide shows the TV Movie/Clickfinder programme guide inside MediaPortal 1.39 (AnyCPU, x86 + x64) with highlights, genre categories, details, episode previews and BasicHome overlay properties. Port of github.com/Scrounger/clickfinder-programguide 1.6.4.0 to the 1.39 assemblies (Core/TVDatabase/TvBusinessLayer/TvPlugin 1.39, enrichEPG 1.6.4.1, .NET 4.7.2, CompatibleVersion 1.39.0.0). The guide data is read from MediaPortal's TV database, so TV Movie EPG Import++ must have imported the TV Movie programme data (table TvMovieProgram); the old Clickfinder database path is only needed for the poster images. Language: German (upstream file); optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.</ExtensionDescription>
-    <VersionDescription>1.6.4.1001: fixed an ArgumentException in HighlightsGuiWindow.FillMovieList (List.GetRange) when fewer highlight movies are available than list slots (5 with TagesTipp, 6 without) or when no TagesTipp (TVMovieBewertung = 4) exists. 1.6.4.1000: MediaPortal 1.39 port of upstream 1.6.4.0. Built AnyCPU against the 1.39 assemblies: ClickfinderProgramGuide.dll 1.6.4.1000 (671,744 B), references Core/TVDatabase/TvBusinessLayer/TvPlugin/Utils/Common.Utils/Dialogs 1.39.0.0, Gentle 1.5.0.29113, enrichEPG 1.6.4.1; CompatibleVersion changed from 1.4.0.0 to 1.39.0.0. The old ClickfinderDB.vb (Jet OLEDB) was already fully commented out upstream and is not used; no native 32-bit dependency remains. Settings getters are null-safe so the plugin no longer crashes at startup when the TV server settings/database are unavailable. Runtime tests: x64 client loads the plugin (file version 1.6.4.1000, compatible) and initializes StartGuiWindow/HighlightsGuiWindow; x86 client loads it as well. Test clients have no TV Movie programme table, so the BasicHome overlay query logs 'no such table'/SQL error until TV Movie EPG Import++ has imported data; full functionality needs TV Movie EPG Import++ data and Clickfinder images. Bundles enrichEPG 1.6.4.1 (NeverOverwrite) so the plugin also loads without a separate TV Movie EPG Import++ installation of that library. Includes TvdbLib 0.8.8.0 rebuilt as AnyCPU in the MediaPortal base folder; the upstream copy was x86-only.</VersionDescription>
+    <VersionDescription>1.6.4.1002: an empty TV group setting or "All Channels" no longer filters out all programmes; the SQL group filter was built with an empty group name before, so Items and Categories views returned 0 rows. The channel group lists in Setup and the category editor now include "All Channels". 1.6.4.1001: fixed an ArgumentException in HighlightsGuiWindow.FillMovieList (List.GetRange) when fewer highlight movies are available than list slots (5 with TagesTipp, 6 without) or when no TagesTipp (TVMovieBewertung = 4) exists. 1.6.4.1000: MediaPortal 1.39 port of upstream 1.6.4.0. Built AnyCPU against the 1.39 assemblies: ClickfinderProgramGuide.dll 1.6.4.1000 (671,744 B), references Core/TVDatabase/TvBusinessLayer/TvPlugin/Utils/Common.Utils/Dialogs 1.39.0.0, Gentle 1.5.0.29113, enrichEPG 1.6.4.1; CompatibleVersion changed from 1.4.0.0 to 1.39.0.0. The old ClickfinderDB.vb (Jet OLEDB) was already fully commented out upstream and is not used; no native 32-bit dependency remains. Settings getters are null-safe so the plugin no longer crashes at startup when the TV server settings/database are unavailable. Runtime tests: x64 client loads the plugin (file version 1.6.4.1000, compatible) and initializes StartGuiWindow/HighlightsGuiWindow; x86 client loads it as well. Test clients have no TV Movie programme table, so the BasicHome overlay query logs 'no such table'/SQL error until TV Movie EPG Import++ has imported data; full functionality needs TV Movie EPG Import++ data and Clickfinder images. Bundles enrichEPG 1.6.4.1 (NeverOverwrite) so the plugin also loads without a separate TV Movie EPG Import++ installation of that library. Includes TvdbLib 0.8.8.0 rebuilt as AnyCPU in the MediaPortal base folder; the upstream copy was x86-only.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation />
-    <ReleaseDate>2026-12-15T00:00:00</ReleaseDate>
+    <ReleaseDate>2026-12-16T00:00:00</ReleaseDate>
     <Tags>epg,clickfinder,tvmovie,guide,programguide</Tags>
     <Location />
     <PlatformCompatibility>AnyCPU</PlatformCompatibility>

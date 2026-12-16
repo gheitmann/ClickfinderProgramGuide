@@ -189,6 +189,11 @@ Public Class Setup
 
             Dim _groups As List(Of ChannelGroup) = ChannelGroup.ListAll
 
+            cbStandardGroup.Items.Add("All Channels")
+            CbQuick1.Items.Add("All Channels")
+            CbQuick2.Items.Add("All Channels")
+            CBOverlayGroup.Items.Add("All Channels")
+
             For i = 0 To _groups.Count - 1
                 cbStandardGroup.Items.Add(_groups(i).GroupName)
                 CbQuick1.Items.Add(_groups(i).GroupName)
@@ -212,6 +217,11 @@ Public Class Setup
                 End If
 
             Next
+
+            If String.IsNullOrWhiteSpace(CPGsettings.StandardTvGroup) Then cbStandardGroup.Text = "All Channels"
+            If String.IsNullOrWhiteSpace(CPGsettings.QuickTvGroup1) Then CbQuick1.Text = "All Channels"
+            If String.IsNullOrWhiteSpace(CPGsettings.QuickTvGroup2) Then CbQuick2.Text = "All Channels"
+            If String.IsNullOrWhiteSpace(CPGsettings.OverlayTvGroup) Then CBOverlayGroup.Text = "All Channels"
 
             'Remote Control:
             For Each c As Control In TableItemsPanel.Controls

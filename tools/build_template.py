@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the MediaPortal 1.39 package template for Clickfinder ProgramGuide 1.6.4.1001.
+"""Build the MediaPortal 1.39 package template for Clickfinder ProgramGuide 1.6.4.1002.
 
 The upstream repository has no .xmp2 manifest, so this generator creates a
 full MpeCore manifest using the proven sections.xml and group/file layout of the
@@ -18,7 +18,7 @@ PKG = os.path.join(ROOT, "packaging")
 SECTIONS = os.path.join(PKG, "sections.xml")
 OUT = os.path.join(PKG, "template.xml")
 NS = uuid.UUID("c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77")
-VERSION = (1, 6, 4, 1001)
+VERSION = (1, 6, 4, 1002)
 PROJECT = next(
     os.path.join(ROOT, name) for name in os.listdir(ROOT)
     if os.path.isdir(os.path.join(ROOT, name))
@@ -72,14 +72,14 @@ def main():
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    msg = "Clickfinder ProgramGuide 1.6.4.1001 targets MediaPortal 1.39. Other MP1 releases are unverified."
+    msg = "Clickfinder ProgramGuide 1.6.4.1002 targets MediaPortal 1.39. Other MP1 releases are unverified."
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
 
     root.append(copy.deepcopy(ET.parse(SECTIONS).getroot()))
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1001 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1002 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Scrounger; MediaPortal 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/ClickfinderProgramGuide"
@@ -96,6 +96,10 @@ def main():
         "Clickfinder database path is only needed for the poster images. Language: German (upstream file); "
         "optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.6.4.1002: an empty TV group setting or \"All Channels\" no longer filters out all programmes; "
+        "the SQL group filter was built with an empty group name before, so Items and Categories views "
+        "returned 0 rows. The channel group lists in Setup and the category editor now include "
+        "\"All Channels\". "
         "1.6.4.1001: fixed an ArgumentException in HighlightsGuiWindow.FillMovieList (List.GetRange) "
         "when fewer highlight movies are available than list slots (5 with TagesTipp, 6 without) or "
         "when no TagesTipp (TVMovieBewertung = 4) exists. "
@@ -113,7 +117,7 @@ def main():
         "the plugin also loads without a separate TV Movie EPG Import++ installation of that library. Includes TvdbLib 0.8.8.0 rebuilt as AnyCPU in the MediaPortal base folder; the upstream copy was x86-only.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-15T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-16T00:00:00"
     ET.SubElement(general, "Tags").text = "epg,clickfinder,tvmovie,guide,programguide"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"

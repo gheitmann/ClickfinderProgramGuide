@@ -33,12 +33,14 @@ Public Class EditCategorie
 
             Dim _groups As List(Of ChannelGroup) = ChannelGroup.ListAll
 
+            cbGroup.Items.Add("All Channels")
             For i = 0 To _groups.Count - 1
                 cbGroup.Items.Add(_groups(i).GroupName)
                 If _groups(i).GroupName = _Categorie.groupName Then
                     cbGroup.Text = _groups(i).GroupName
                 End If
             Next
+            If String.IsNullOrWhiteSpace(_Categorie.groupName) Then cbGroup.Text = "All Channels"
 
         End If
 
