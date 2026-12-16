@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the MediaPortal 1.39 package template for Clickfinder ProgramGuide 1.6.4.1000.
+"""Build the MediaPortal 1.39 package template for Clickfinder ProgramGuide 1.6.4.1001.
 
 The upstream repository has no .xmp2 manifest, so this generator creates a
 full MpeCore manifest using the proven sections.xml and group/file layout of the
@@ -18,7 +18,7 @@ PKG = os.path.join(ROOT, "packaging")
 SECTIONS = os.path.join(PKG, "sections.xml")
 OUT = os.path.join(PKG, "template.xml")
 NS = uuid.UUID("c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77")
-VERSION = (1, 6, 4, 1000)
+VERSION = (1, 6, 4, 1001)
 PROJECT = next(
     os.path.join(ROOT, name) for name in os.listdir(ROOT)
     if os.path.isdir(os.path.join(ROOT, name))
@@ -72,14 +72,14 @@ def main():
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    msg = "Clickfinder ProgramGuide 1.6.4.1000 targets MediaPortal 1.39. Other MP1 releases are unverified."
+    msg = "Clickfinder ProgramGuide 1.6.4.1001 targets MediaPortal 1.39. Other MP1 releases are unverified."
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
 
     root.append(copy.deepcopy(ET.parse(SECTIONS).getroot()))
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1000 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1001 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Scrounger; MediaPortal 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/ClickfinderProgramGuide"
@@ -96,6 +96,9 @@ def main():
         "Clickfinder database path is only needed for the poster images. Language: German (upstream file); "
         "optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.6.4.1001: fixed an ArgumentException in HighlightsGuiWindow.FillMovieList (List.GetRange) "
+        "when fewer highlight movies are available than list slots (5 with TagesTipp, 6 without) or "
+        "when no TagesTipp (TVMovieBewertung = 4) exists. "
         "1.6.4.1000: MediaPortal 1.39 port of upstream 1.6.4.0. Built AnyCPU against the 1.39 assemblies: "
         "ClickfinderProgramGuide.dll 1.6.4.1000 (671,744 B), references Core/TVDatabase/TvBusinessLayer/"
         "TvPlugin/Utils/Common.Utils/Dialogs 1.39.0.0, Gentle 1.5.0.29113, enrichEPG 1.6.4.1; "

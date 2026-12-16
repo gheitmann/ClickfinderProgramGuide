@@ -409,7 +409,8 @@ Namespace ClickfinderProgramGuide
                     If CPGsettings.OverviewShowTagesTipp = True Then
                         Try
                             _TagesTippList = _TopMoviesOfDayList.FindAll(Function(x As TVMovieProgram) _
-                                            x.TVMovieBewertung = 4).GetRange(0, 1)
+                                            x.TVMovieBewertung = 4)
+                            If _TagesTippList.Count > 1 Then _TagesTippList = _TagesTippList.GetRange(0, 1)
 
                             'TagesTipp vorhanden -> Listcontrol
                             If _TagesTippList.Count > 0 Then
@@ -476,10 +477,10 @@ Namespace ClickfinderProgramGuide
 
                     'TagesTipp anzeigen / nicht anzeigen, entsprechend Counter setzen und List vorbereiten
                     If _ShowTagesTipp = True Then
-                        _TopMoviesOfDayList = _TopMoviesOfDayList.GetRange(0, 5)
+                        _TopMoviesOfDayList = _TopMoviesOfDayList.GetRange(0, Math.Min(5, _TopMoviesOfDayList.Count))
                         _ItemCounter = 2
                     Else
-                        _TopMoviesOfDayList = _TopMoviesOfDayList.GetRange(0, 6)
+                        _TopMoviesOfDayList = _TopMoviesOfDayList.GetRange(0, Math.Min(6, _TopMoviesOfDayList.Count))
                         _ItemCounter = 1
                     End If
 

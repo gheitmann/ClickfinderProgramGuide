@@ -6,9 +6,9 @@ version 1.6.4.0).
 
 | Item | Value |
 |---|---|
-| Port version | 1.6.4.1000 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
-| Package | `dist/ClickfinderProgramGuide-1.6.4.1000-MP139.mpe1` — 99 payload entries, 11,339,307 B, SHA-256 `db726e81d9b3e57c82ae24bcad04411d881c510fa5e56bb30c0e4df1e0f5aed7` |
-| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 680,448 B, AssemblyVersion 1.6.4.1000, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
+| Port version | 1.6.4.1001 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
+| Package | `dist/ClickfinderProgramGuide-1.6.4.1001-MP139.mpe1` — 99 payload entries, 11,338,682 B, SHA-256 `aadd541833bdcfd5e92c0e1924afdc2675c1aa9af3cebb1b45480a732d8923ee` |
+| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 672,256 B, AssemblyVersion 1.6.4.1001, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
 | Main payload | `%Plugins%\Windows\ClickfinderProgramGuide.dll`, `%Plugins%\Windows\enrichEPG.dll` (1.6.4.1, `NeverOverwrite`), `%Base%\TvdbLib.dll` (0.8.8.0, AnyCPU, `AlwaysOverwrite`), `%Language%\ClickfinderPG\de.xml` |
 | Optional group | "Legacy skin files" (default off): the 2014 skin files for Titan, StreamedMP and DefaultWide under `%Skin%\<Skin>\` |
 | Requirements | MediaPortal 1.39 (x86 or x64); TV Movie EPG Import++ must have imported TV Movie programme data (`TvMovieProgram` table in the TV database). The Clickfinder database path (`tvdaten.mdb`) is only used for poster images. |
@@ -29,6 +29,9 @@ version 1.6.4.0).
   on the old code and is obsolete.
 - No source changes were needed in the GUI windows; the VB code compiles against 1.39 as-is after the
   reference/compat update.
+- 1.6.4.1001: `GuiHighlights.vb` (`FillMovieList`) no longer throws `ArgumentException` from
+  `List.GetRange` when fewer highlight movies are available than list slots (5 with TagesTipp, 6
+  without) or when no TagesTipp (`TVMovieBewertung = 4`) exists.
 
 ## Build and package
 
@@ -36,7 +39,7 @@ version 1.6.4.0).
 python tools\build.py            # VS BuildTools MSBuild, refasm path C:\OpenCode\mp-tools\refasm\pkg\build
 python tools\build_template.py   # packaging\template.xml
 MpeIndex.exe packaging\template.xml packaging\indexed.xml
-python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.1000-MP139.mpe1 + .sha256
+python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.1001-MP139.mpe1 + .sha256
 ```
 
 ## Runtime test (MediaPortal 1.39, .NET 4.7.2)
