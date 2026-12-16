@@ -179,7 +179,7 @@ Namespace ClickfinderProgramGuide
 
                         Dim _SqlStringBuilder As New StringBuilder("Select * from program INNER JOIN TvMovieProgram ON program.idprogram = TvMovieProgram.idProgram ")
                         _SqlStringBuilder.Append("WHERE #CPGFilter AND startTime >= #StartTime AND startTime <= #EndTime ")
-                        _SqlStringBuilder.Append("AND starRating >= 1 AND TvMovieBewertung < 6 ")
+                        _SqlStringBuilder.Append("AND (starRating >= 1 OR TvMovieProgram.Kurzkritik LIKE '%Sterne%') AND TvMovieBewertung < 6 ")
                         _SqlStringBuilder.Append("AND (genre NOT LIKE '%Serie' OR genre NOT LIKE '%Reihe' OR genre NOT LIKE '%Sitcom%' OR genre NOT LIKE '%Zeichentrick%') ")
                         _SqlStringBuilder.Append("#CPGgroupBy ")
                         _SqlStringBuilder.Append("#CPGorderBy")
@@ -198,7 +198,7 @@ Namespace ClickfinderProgramGuide
 
                         Dim _SqlStringBuilder As New StringBuilder("Select * from program INNER JOIN TvMovieProgram ON program.idprogram = TvMovieProgram.idProgram ")
                         _SqlStringBuilder.Append("WHERE #CPGFilter AND startTime >= #StartTime AND startTime <= #EndTime ")
-                        _SqlStringBuilder.Append("AND starRating >= 1 AND TvMovieBewertung < 6 ")
+                        _SqlStringBuilder.Append("AND (starRating >= 1 OR TvMovieProgram.Kurzkritik LIKE '%Sterne%') AND TvMovieBewertung < 6 ")
                         _SqlStringBuilder.Append("AND (genre NOT LIKE '%Serie' OR genre NOT LIKE '%Reihe' OR genre NOT LIKE '%Sitcom%' OR genre NOT LIKE '%Zeichentrick%') ")
                         _SqlStringBuilder.Append("#CPGgroupBy ")
                         _SqlStringBuilder.Append("#CPGorderBy")

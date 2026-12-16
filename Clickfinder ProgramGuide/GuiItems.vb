@@ -430,6 +430,16 @@ Namespace ClickfinderProgramGuide
 
 #Region "Functions"
 
+        ''' <summary>
+        ''' Clickfinder 5.x leaves the detailed rating string empty, so TV Movie EPG Import++ stores
+        ''' program.starRating = -1 for every programme. The editorial rating is still present in
+        ''' TvMovieProgram.Kurzkritik ("N von 5 Sterne"); accept it as rated as well. Also rewrites
+        ''' legacy category SQL stored in the database before this change.
+        ''' </summary>
+        Friend Shared Function NormalizeRatingFilter(ByVal sql As String) As String
+            Return sql.Replace("AND starRating >= 1 AND", "AND (starRating >= 1 OR TvMovieProgram.Kurzkritik LIKE '%Sterne%') AND")
+        End Function
+
         Friend Shared Function GetSqlCPGFilterString(ByVal TvGroupFilter As String, ByVal ShowLocalMovies As Boolean, ByVal ShowLocalSeries As Boolean, ByVal MinRuntime As Integer) As String
             '#CPGFilter vorbereiten (leer oder "All Channels" = kein Gruppenfilter)
             Dim _CPGFilter As New StringBuilder("1=1")
@@ -558,7 +568,7 @@ Namespace ClickfinderProgramGuide
 
 
                 'SQL String bauen
-                Dim _SqlStringBuilder As New StringBuilder(m_SqlString)
+                Dim _SqlStringBuilder As New StringBuilder(NormalizeRatingFilter(m_SqlString))
                 _SqlStringBuilder.Replace("#StartTime", MySqlDate(m_StartTime))
                 _SqlStringBuilder.Replace("#EndTime", MySqlDate(m_EndTime))
                 _SqlStringBuilder.Replace("#CPGFilter", GetSqlCPGFilterString(m_TvGroupFilter, m_RemoveLocalMovies, m_RemoveLocalSeries, m_MinRuntime))

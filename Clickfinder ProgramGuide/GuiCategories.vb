@@ -642,7 +642,7 @@ Namespace ClickfinderProgramGuide
 
 
                 'SQL String bauen
-                Dim _SqlStringBuilder As New StringBuilder(_Categorie.SqlString)
+                Dim _SqlStringBuilder As New StringBuilder(ItemsGuiWindow.NormalizeRatingFilter(_Categorie.SqlString))
                 _SqlStringBuilder.Replace("#StartTime", MySqlDate(_startTime))
                 _SqlStringBuilder.Replace("#EndTime", MySqlDate(_endTime))
                 _SqlStringBuilder.Replace("#CPGFilter", ItemsGuiWindow.GetSqlCPGFilterString(_Categorie.groupName, CPGsettings.CategorieShowLocalMovies, CPGsettings.CategorieShowLocalSeries, _Categorie.MinRunTime))

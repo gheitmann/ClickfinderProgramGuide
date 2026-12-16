@@ -74,6 +74,14 @@ ClickfinderProgramGuide
  
  </summary>
 </member>
+<member name="M:ClickfinderProgramGuide.ClickfinderProgramGuide.ItemsGuiWindow.NormalizeRatingFilter(System.String)">
+ <summary>
+ Clickfinder 5.x leaves the detailed rating string empty, so TV Movie EPG Import++ stores
+ program.starRating = -1 for every programme. The editorial rating is still present in
+ TvMovieProgram.Kurzkritik ("N von 5 Sterne"); accept it as rated as well. Also rewrites
+ legacy category SQL stored in the database before this change.
+ </summary>
+</member>
 <member name="T:ClickfinderProgramGuide.MyLog">
  <summary>
  An implementation of a log mechanism for the GUI library.

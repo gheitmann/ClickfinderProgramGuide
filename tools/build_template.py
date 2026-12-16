@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the MediaPortal 1.39 package template for Clickfinder ProgramGuide 1.6.4.1003.
+"""Build the MediaPortal 1.39 package template for Clickfinder ProgramGuide 1.6.4.1004.
 
 The upstream repository has no .xmp2 manifest, so this generator creates a
 full MpeCore manifest using the proven sections.xml and group/file layout of the
@@ -18,7 +18,7 @@ PKG = os.path.join(ROOT, "packaging")
 SECTIONS = os.path.join(PKG, "sections.xml")
 OUT = os.path.join(PKG, "template.xml")
 NS = uuid.UUID("c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77")
-VERSION = (1, 6, 4, 1003)
+VERSION = (1, 6, 4, 1004)
 PROJECT = next(
     os.path.join(ROOT, name) for name in os.listdir(ROOT)
     if os.path.isdir(os.path.join(ROOT, name))
@@ -72,14 +72,14 @@ def main():
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    msg = "Clickfinder Program Guide 1.6.4.1003 targets MediaPortal 1.39. Other MP1 releases are unverified."
+    msg = "Clickfinder Program Guide 1.6.4.1004 targets MediaPortal 1.39. Other MP1 releases are unverified."
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
 
     root.append(copy.deepcopy(ET.parse(SECTIONS).getroot()))
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1003 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1004 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Scrounger; MediaPortal 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/ClickfinderProgramGuide"
@@ -96,6 +96,11 @@ def main():
         "Clickfinder database path is only needed for the poster images. Language: German (upstream file); "
         "optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.6.4.1004: Clickfinder 5.x leaves the detailed rating string (Sendungen.Bewertungen) empty, "
+        "so TV Movie EPG Import++ stores program.starRating = -1 for imported programmes and the "
+        "Movies views/categories that filter on starRating >= 1 returned 0 rows. The filter now also "
+        "accepts the editorial rating in TvMovieProgram.Kurzkritik (\"N von 5 Sterne\"), and the "
+        "legacy category SQL stored in the database is rewritten when loaded. "
         "1.6.4.1003: the in-memory TV group filters in HighlightsGuiWindow.FillMovieList, "
         "HighlightsGuiWindow.FillHighlightsList and the BasicHome overlay compared channel GroupNames "
         "with the configured group name; an empty value or \"All Channels\" matched no channel, so "
