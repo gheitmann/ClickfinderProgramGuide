@@ -452,8 +452,10 @@ Namespace ClickfinderProgramGuide
 
                     _timer = Date.Now
 
-                    'List: nur standard TvGruppe
-                    _TopMoviesOfDayList = _TopMoviesOfDayList.FindAll(Function(x As TVMovieProgram) x.ReferencedProgram.ReferencedChannel.GroupNames.Contains(CPGsettings.StandardTvGroup))
+                    'List: nur standard TvGruppe (leer oder "All Channels" = kein Filter)
+                    If Helper.IsTvGroupFilterActive(CPGsettings.StandardTvGroup) Then
+                        _TopMoviesOfDayList = _TopMoviesOfDayList.FindAll(Function(x As TVMovieProgram) x.ReferencedProgram.ReferencedChannel.GroupNames.Contains(CPGsettings.StandardTvGroup))
+                    End If
 
                     'Duplicate raus: Title, EpisodeName, Channel, StartZeit gleich
                     _TopMoviesOfDayList = _TopMoviesOfDayList.Distinct(New TVMovieProgram_GroupByTitleEpisodeNameIdChannelStartTime).ToList
@@ -639,8 +641,10 @@ Namespace ClickfinderProgramGuide
                     _HighLightsItemsList = _LoadHighlightsDataList _
                                             .FindAll(Function(y As TVMovieProgram) y.idSeries = 0 _
                                                      And y.ReferencedProgram.StartTime > _ClickfinderCurrentDate.AddHours(CPGsettings.OverviewShowHighlightsAfter) _
-                                                     And y.ReferencedProgram.ReferencedChannel.GroupNames.Contains(CPGsettings.StandardTvGroup)) _
+                                                     And (Not Helper.IsTvGroupFilterActive(CPGsettings.StandardTvGroup) OrElse y.ReferencedProgram.ReferencedChannel.GroupNames.Contains(CPGsettings.StandardTvGroup))) _
                                             .Distinct(New TVMovieProgram_GroupByTitleEpisodeNameIdChannelStartTime).ToList
+
+                    MyLog.Info("[HighlightsGUIWindow] [FillHighlightsList]: {0} Highlights after filter (StandardTvGroup = '{1}')", _HighLightsItemsList.Count, CPGsettings.StandardTvGroup)
 
                     ' _HighlightsList.ListItems.AddRange(_HighLightsItemsList.ConvertAll(Of GUIListItem)(New Converter(Of TVMovieProgram, GUIListItem)(Function(c As TVMovieProgram) New GUIListItem() With { _
                     ' .ItemId = c.idProgram, _

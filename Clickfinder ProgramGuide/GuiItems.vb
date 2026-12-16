@@ -1220,6 +1220,11 @@ Namespace ClickfinderProgramGuide
 
             Dim _groups As IList(Of ChannelGroup) = ChannelGroup.ListAll
 
+            Dim lItemAllChannels As New GUIListItem
+            lItemAllChannels.Label = "All Channels"
+            dlgContext.Add(lItemAllChannels)
+            lItemAllChannels.Dispose()
+
             For i = 0 To _groups.Count - 1
                 Dim lItem As New GUIListItem
                 lItem.Label = _groups(i).GroupName

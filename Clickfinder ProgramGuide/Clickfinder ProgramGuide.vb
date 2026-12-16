@@ -326,8 +326,10 @@ Namespace ClickfinderProgramGuide
 
                 MyLog.Debug("[BasicHomeOverlay] [ClickfinderProgramGuideOverlayMovies]: {0} Movies loaded from Database (setting = {1})", _OverLayMoviesList.Count, CPGsettings.OverlayTime)
 
-                'List: TvGruppe filter
-                _OverLayMoviesList = _OverLayMoviesList.FindAll(Function(x As TVMovieProgram) x.ReferencedProgram.ReferencedChannel.GroupNames.Contains(CPGsettings.OverlayTvGroup))
+                'List: TvGruppe filter (leer oder "All Channels" = kein Filter)
+                If Helper.IsTvGroupFilterActive(CPGsettings.OverlayTvGroup) Then
+                    _OverLayMoviesList = _OverLayMoviesList.FindAll(Function(x As TVMovieProgram) x.ReferencedProgram.ReferencedChannel.GroupNames.Contains(CPGsettings.OverlayTvGroup))
+                End If
 
                 'List: nicht local = 0 -> sofern in Settings
                 If CPGsettings.OverlayShowLocalMovies = True Then

@@ -40,6 +40,11 @@ Public Class Helper
         End Get
     End Property
 
+    Friend Shared Function IsTvGroupFilterActive(ByVal tvGroup As String) As Boolean
+        If String.IsNullOrWhiteSpace(tvGroup) Then Return False
+        Return Not String.Equals(tvGroup.Trim(), "All Channels", StringComparison.OrdinalIgnoreCase)
+    End Function
+
 
     Friend Shared ReadOnly Property ORDERBYstartTime() As String
         Get

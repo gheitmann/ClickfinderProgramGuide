@@ -6,9 +6,9 @@ version 1.6.4.0).
 
 | Item | Value |
 |---|---|
-| Port version | 1.6.4.1002 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
-| Package | `dist/ClickfinderProgramGuide-1.6.4.1002-MP139.mpe1` — 99 payload entries, 11,339,054 B, SHA-256 `5a8be92757f0c59959fb6457d65f6a1f932cec4acac63eae18741e90d7341745` |
-| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 672,768 B, AssemblyVersion 1.6.4.1002, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
+| Port version | 1.6.4.1003 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
+| Package | `dist/ClickfinderProgramGuide-1.6.4.1003-MP139.mpe1` — 99 payload entries, 11,339,353 B, SHA-256 `203a7dec2dcd554bdf59884a1cdf44eae69074c733c413989988b692fc254d1d` |
+| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 673,280 B, AssemblyVersion 1.6.4.1003, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
 | Main payload | `%Plugins%\Windows\ClickfinderProgramGuide.dll`, `%Plugins%\Windows\enrichEPG.dll` (1.6.4.1, `NeverOverwrite`), `%Base%\TvdbLib.dll` (0.8.8.0, AnyCPU, `AlwaysOverwrite`), `%Language%\ClickfinderPG\de.xml` |
 | Optional group | "Legacy skin files" (default off): the 2014 skin files for Titan, StreamedMP and DefaultWide under `%Skin%\<Skin>\` |
 | Requirements | MediaPortal 1.39 (x86 or x64); TV Movie EPG Import++ must have imported TV Movie programme data (`TvMovieProgram` table in the TV database). The Clickfinder database path (`tvdaten.mdb`) is only used for poster images. |
@@ -32,6 +32,11 @@ version 1.6.4.0).
 - 1.6.4.1001: `GuiHighlights.vb` (`FillMovieList`) no longer throws `ArgumentException` from
   `List.GetRange` when fewer highlight movies are available than list slots (5 with TagesTipp, 6
   without) or when no TagesTipp (`TVMovieBewertung = 4`) exists.
+- 1.6.4.1003: the in-memory TV group filters in `HighlightsGuiWindow.FillMovieList`,
+  `HighlightsGuiWindow.FillHighlightsList` and the BasicHome overlay compared `GroupNames` with the
+  configured group name; an empty value or `All Channels` matched no channel, so Highlights and the
+  overlay stayed empty. Both now mean no group filter (same rule as the SQL filter in 1.6.4.1002);
+  the filter menus in Items and Categories include `All Channels` again.
 - 1.6.4.1002: an empty TV group setting or `All Channels` no longer filters out all programmes.
   `GuiItems.GetSqlCPGFilterString` always appended a channel-group subquery, so an empty
   `ClickfinderStandardTvGroup` (or any group name not present in the TV server) produced
@@ -45,7 +50,7 @@ version 1.6.4.0).
 python tools\build.py            # VS BuildTools MSBuild, refasm path C:\OpenCode\mp-tools\refasm\pkg\build
 python tools\build_template.py   # packaging\template.xml
 MpeIndex.exe packaging\template.xml packaging\indexed.xml
-python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.1002-MP139.mpe1 + .sha256
+python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.1003-MP139.mpe1 + .sha256
 ```
 
 ## Runtime test (MediaPortal 1.39, .NET 4.7.2)
