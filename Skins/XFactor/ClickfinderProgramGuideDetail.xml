@@ -1,0 +1,939 @@
+<window>
+  <id>1656544652</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Clickfinder Program Guide</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <!-- <define>#header.BG.overlay:osdbackground1.png</define> -->
+  <controls>
+
+    <!-- Background & StreamedMP Layout -->
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>hover_ClickfinderProgramGuide.png</texture>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>Background FanArt Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#DetailFanArt</texture>
+    </control>
+
+    <control>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>TopBar Image</description>
+      <type>image</type>
+      <posX>20</posX>
+      <posY>14</posY>
+      <width>1240</width>
+      <height>46</height>
+      <texture>ClickfinderPG_TopBarBG.png</texture>
+    </control>
+
+    <control>
+      <description>Date Time</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1244</posX>
+      <posY>25</posY>
+      <label>#date | #time</label>
+      <align>right</align>
+      <font>mediastream12</font>
+      <textcolor>ffa9d0f7</textcolor>
+    </control>
+
+    <!-- Tv Movie++ Last UpdateLabel-->
+    <control>
+      <description>TvMovie++ LastUpdate</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>40</posX>
+      <posY>25</posY>
+      <label>#SettingLastUpdate</label>
+      <font>mediastream12</font>
+      <align>left</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>100</posX>
+      <posY>90</posY>
+      <width>1080</width>
+      <height>590</height>
+      <texture>ClickfinderPG_DetailBG.png</texture>
+    </control>
+
+    <!--rechts vom Separator-->
+    <control>
+      <description>Seporator Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>335</posX>
+      <posY>90</posY>
+      <width>5</width>
+      <height>590</height>
+      <texture></texture>
+      <colorkey>0</colorkey>
+      <centered>no</centered>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>ClickfinderPG_SepHor.png</texture>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Detail Titel</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>100</posY>
+      <width>750</width>
+      <align>left</align>
+      <font>mediastream14tc</font>
+      <textcolor>ffffffff</textcolor>
+      <label>#DetailTitle</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Detail org. Titel</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>352</posX>
+      <posY>130</posY>
+      <width>750</width>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <label>#DetailorgTitle</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Detail FSK Logo</description>
+      <type>image</type>
+      <id>37</id>
+      <posX>1110</posX>
+      <posY>100</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture></texture>
+      <colorkey>0</colorkey>
+      <filtered>yes</filtered>
+      <centered>no</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#DetailFSK</texture>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail RatingStars</description>
+      <type>imagelist</type>
+      <id>44</id>
+      <posX>350</posX>
+      <posY>162</posY>
+      <width>120</width>
+      <height>40</height>
+      <textureWidth>32</textureWidth>
+      <textureHeight>32</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#DetailRatingStar</percentage>
+      <visible>!string.starts(#DetailRatingStar,0)</visible>
+    </control>
+
+    <control>
+      <description>Label Genre</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>204</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.GenreLabel</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>ListItem Genre</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>480</posX>
+      <posY>204</posY>
+      <width>460</width>
+      <label>#DetailGenre</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Label Jahr/Country</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>224</posY>
+      <width>50</width>
+      <label>#ClickfinderPG.Translation.YearLabel</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail Year/Countryr</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>480</posX>
+      <posY>224</posY>
+      <width>680</width>
+      <label>#DetailCountry #DetailYear</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Label Regie</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>246</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.RegieLabel</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail Regie</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>480</posX>
+      <posY>246</posY>
+      <width>460</width>
+      <label>#DetailRegie</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Label Schauspieler</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>270</posY>
+      <width>120</width>
+      <label>#ClickfinderPG.Translation.ActorsLabel</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail Actors</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>480</posX>
+      <posY>270</posY>
+      <width>680</width>
+      <label>#DetailActors</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Label KurzKritik</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>292</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.Critic</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail Kurzkritik</description>
+      <type>fadelabel</type>
+      <id>42</id>
+      <posX>480</posX>
+      <posY>292</posY>
+      <width>680</width>
+      <label>#DetailKritik</label>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail Describtion</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>330</posY>
+      <width>820</width>
+      <height>280</height>
+      <label>#DetailDescription</label>
+      <seperator>-------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+      <font>mediastream12</font>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <!--links vom Separator-->
+    <control>
+      <description>Detail Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>110</posX>
+      <posY>100</posY>
+      <width>216</width>
+      <height>160</height>
+      <texture>#DetailImage</texture>
+      <colorkey>0</colorkey>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail TvMovieStar</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>90</posX>
+      <posY>234</posY>
+      <width>48</width>
+      <height>48</height>
+      <texture></texture>
+      <colorkey>0</colorkey>
+      <filtered>yes</filtered>
+      <centered>no</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#DetailTvMovieStar</texture>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail RecordingState</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>300</posX>
+      <posY>244</posY>
+      <width>26</width>
+      <height>26</height>
+      <texture></texture>
+      <colorkey>0</colorkey>
+      <filtered>yes</filtered>
+      <centered>no</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#DetailRecordingState</texture>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Label Zeit</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>110</posX>
+      <posY>280</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.TimeLabel</label>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Detail time</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>326</posX>
+      <posY>280</posY>
+      <width>150</width>
+      <align>right</align>
+      <font>mediastream10</font>
+      <textcolor>ff909090</textcolor>
+      <label>#DetailTime</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Label Dauer</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>110</posX>
+      <posY>304</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.DurationLabel</label>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ffffffff</textcolor>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Detail Duration</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>326</posX>
+      <posY>304</posY>
+      <width>120</width>
+      <align>right</align>
+      <font>mediastream10</font>
+      <textcolor>ff909090</textcolor>
+      <label>#DetailDuration</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+
+    <control>
+      <description>Label Kanal</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>110</posX>
+      <posY>328</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.ChannelLabel</label>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>ListItem Kanal</description>
+      <type>fadelabel</type>
+      <id>33</id>
+      <posX>326</posX>
+      <posY>328</posY>
+      <width>300</width>
+      <align>right</align>
+      <font>mediastream10</font>
+      <textcolor>ff909090</textcolor>
+      <label>#DetailChannel</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+
+    <!-- Program Infos / Einzelbewertung-->
+
+    <control>
+      <description>Seporator Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>340</posX>
+      <posY>612</posY>
+      <width>900</width>
+      <height>5</height>
+      <texture></texture>
+      <colorkey>0</colorkey>
+      <centered>no</centered>
+      <keepaspectratio>no</keepaspectratio>
+      <texture>ClickfinderPG_Sep.png</texture>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Program Audio Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>370</posX>
+      <posY>620</posY>
+      <width>80</width>
+      <height>50</height>
+      <texture>#DetailAudioImage</texture>
+      <colorkey>0</colorkey>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Program HD/SD Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>470</posX>
+      <posY>620</posY>
+      <width>80</width>
+      <height>50</height>
+      <texture>#DetailProgramFormat</texture>
+      <colorkey>0</colorkey>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+
+    <control>
+      <description>Fun</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>570</posX>
+      <posY>640</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.FunLabel</label>
+      <font>mediastream10</font>
+      <align>center</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <description>FunStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>604</posX>
+      <posY>656</posY>
+      <width>100</width>
+      <height>10</height>
+      <textureWidth>12</textureWidth>
+      <textureHeight>12</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>3</imagesToDraw>
+      <percentage>#DetailRatingFun</percentage>
+      <visible></visible>
+    </control>
+
+    <control>
+      <description>Action</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>670</posX>
+      <posY>640</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.ActionLabel</label>
+      <font>mediastream10</font>
+      <align>center</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <description>ActionStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>704</posX>
+      <posY>656</posY>
+      <width>100</width>
+      <height>10</height>
+      <textureWidth>12</textureWidth>
+      <textureHeight>12</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>3</imagesToDraw>
+      <percentage>#DetailRatingAction</percentage>
+      <visible></visible>
+    </control>
+
+    <control>
+      <description>Gefühl</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>770</posX>
+      <posY>640</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.EmotionsLabel</label>
+      <font>mediastream10</font>
+      <align>center</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <description>GefühlStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>804</posX>
+      <posY>656</posY>
+      <width>100</width>
+      <height>10</height>
+      <textureWidth>12</textureWidth>
+      <textureHeight>12</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>3</imagesToDraw>
+      <percentage>#DetailRatingEmotions</percentage>
+      <visible></visible>
+    </control>
+
+    <control>
+      <description>Erotik</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>870</posX>
+      <posY>640</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.EroticLabel</label>
+      <font>mediastream10</font>
+      <align>center</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <description>ErotikStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>904</posX>
+      <posY>656</posY>
+      <width>100</width>
+      <height>10</height>
+      <textureWidth>12</textureWidth>
+      <textureHeight>12</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>3</imagesToDraw>
+      <percentage>#DetailRatingErotic</percentage>
+      <visible></visible>
+    </control>
+
+    <control>
+      <description>Spannung</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>970</posX>
+      <posY>640</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.SuspenseLabel</label>
+      <font>mediastream10</font>
+      <align>center</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <description>SpannungStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>1004</posX>
+      <posY>656</posY>
+      <width>100</width>
+      <height>10</height>
+      <textureWidth>12</textureWidth>
+      <textureHeight>12</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>3</imagesToDraw>
+      <percentage>#DetailRatingSuspense</percentage>
+      <visible></visible>
+    </control>
+
+    <control>
+      <description>Anspruch</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1070</posX>
+      <posY>640</posY>
+      <width>100</width>
+      <label>#ClickfinderPG.Translation.LevelLabel</label>
+      <font>mediastream10</font>
+      <align>center</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <description>AnspruchStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>1104</posX>
+      <posY>656</posY>
+      <width>100</width>
+      <height>10</height>
+      <textureWidth>12</textureWidth>
+      <textureHeight>12</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>3</imagesToDraw>
+      <percentage>#DetailRatingLevel</percentage>
+      <visible></visible>
+    </control>
+
+    <!-- ActionGroup -->
+    <import>ClickfinderProgramGuide.HiddenMenu.xml</import>
+
+    <control>
+      <description>button group</description>
+      <type>group</type>
+      <posX>110</posX>
+      <posY>430</posY>
+      <!--Button Height 30-->
+      <layout>Stacklayout</layout>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+
+      <control>
+        <description>Gui Episode Preview aufrufen sofern Serie</description>
+        <type>button</type>
+        <id>120</id>
+        <hyperlink>1656544657</hyperlink>
+        <hyperlinkParameter>idSeries: #DetailSeriesID</hyperlinkParameter>
+        <width>216</width>
+        <height>30</height>
+        <label>#ClickfinderPG.Translation.allNewEpisodes</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>10</onup>
+        <ondown>14</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible>!string.equals(#DetailSeriesID,0)+plugin.isenabled(MP-TV Series)</visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+
+      <control>
+        <description>MP-TvSeries oder Mov.Pic aufrufen</description>
+        <type>button</type>
+        <id>14</id>
+        <width>216</width>
+        <height>30</height>
+        <label>#DetailJumpToLabel</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>120</onup>
+        <ondown>150</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible>!string.equals(#DetailSeriesID,0)+plugin.isenabled(MP-TV Series)|!string.equals(#DetailMovPicID,0)+plugin.isenabled(Moving Pictures)</visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+     
+      <control>
+        <description>TvWish</description>
+        <type>button</type>
+        <id>150</id>
+        <hyperlink>70943675</hyperlink>
+        <hyperlinkParameter>eq(#currentmoduleid,'1656544652'), 'NEWTVWISH//TITLE=#DetailTitle</hyperlinkParameter>
+        <width>216</width>
+        <height>30</height>
+        <label>TvWish</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>14</onup>
+        <ondown>130</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible>plugin.isenabled(OnlineVideos)</visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+      
+      <control>
+        <description>Online Videos IMDB</description>
+        <type>button</type>
+        <id>130</id>
+        <hyperlink>4755</hyperlink>
+        <hyperlinkParameter>site:IMDb Movie Trailers|search:#DetailTitle|return:Locked</hyperlinkParameter>
+        <width>216</width>
+        <height>30</height>
+        <label>#ClickfinderPG.Translation.IMDB</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>150</onup>
+        <ondown>13</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible>plugin.isenabled(OnlineVideos)</visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+
+      <control>
+        <description>Remember</description>
+        <type>button</type>
+        <id>13</id>
+        <width>216</width>
+        <height>30</height>
+        <label>#ClickfinderPG.Translation.Remember</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>130</onup>
+        <ondown>12</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible></visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+
+      <control>
+        <description>Record</description>
+        <type>button</type>
+        <id>12</id>
+        <width>216</width>
+        <height>30</height>
+        <label>#ClickfinderPG.Translation.Record</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>13</onup>
+        <ondown>11</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible></visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+
+      <control>
+        <description>Play / View Channel</description>
+        <type>button</type>
+        <id>11</id>
+        <width>216</width>
+        <height>30</height>
+        <label>#ClickfinderPG.Translation.ChannelON</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>12</onup>
+        <ondown>10</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible></visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+
+      <control>
+        <description>Back</description>
+        <type>button</type>
+        <id>10</id>
+        <width>216</width>
+        <height>30</height>
+        <label>#ClickfinderPG.Translation.Back</label>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <onup>11</onup>
+        <ondown>120</ondown>
+        <textalign>center</textalign>
+        <font>mediastream10</font>
+        <visible></visible>
+        <animation effect="fade" time="500">WindowOpen</animation>
+        <animation effect="fade" time="500">WindowClose</animation>
+      </control>
+
+    </control>
+  </controls>
+
+</window>
+

@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>10</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>30</buttonY>
+      <buttonwidth>43</buttonwidth>
+      <buttonheight>350</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>Action_nofocus.png</textureNoFocus>
+      <width>275</width>
+      <height>900</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>26</posX>
+        <posY>78</posY>
+        <width>367</width>
+        <height>591</height>
+        <texture>Backslide.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!control.hasfocus(10)|!control.hasfocus(30)</visible>
+        <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+        <animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+      </control>
+      <control>
+        <description>button group</description>
+        <type>group</type>
+        <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+        <animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+        <posX>71</posX>
+        <posY>121</posY>
+        <layout>Stacklayout</layout>
+        <visible>!control.hasfocus(10)|!control.hasfocus(30)</visible>
+        <control>
+          <description>Now</description>
+          <type>button</type>
+          <id>2</id>
+          <hyperlink>1656544654</hyperlink>
+          <hyperlinkParameter>CPG.Now</hyperlinkParameter>
+          <label>#ClickfinderPG.Translation.Now</label>
+          <textalign>center</textalign>
+          <onup>200</onup>
+          <ondown>3</ondown>
+          <onright>10</onright>
+        </control>
+        <control>
+          <description>20:15</description>
+          <type>button</type>
+          <id>3</id>
+          <hyperlink>1656544654</hyperlink>
+          <hyperlinkParameter>CPG.PrimeTime</hyperlinkParameter>
+          <label>#ClickfinderPG.Translation.PrimeTime</label>
+          <textalign>center</textalign>
+          <onup>2</onup>
+          <ondown>4</ondown>
+          <onright>10</onright>
+        </control>
+        <control>
+          <description>22:00 Movies</description>
+          <type>button</type>
+          <id>4</id>
+          <hyperlink>1656544654</hyperlink>
+          <hyperlinkParameter>CPG.LateTime</hyperlinkParameter>
+          <label>#ClickfinderPG.Translation.LateTime</label>
+          <textalign>center</textalign>
+          <onup>3</onup>
+          <ondown>5</ondown>
+          <onright>10</onright>
+        </control>
+        <control>
+          <description>AllMovies</description>
+          <type>button</type>
+          <id>5</id>
+          <label>#ClickfinderPG.Translation.allMoviesNow</label>
+          <textalign>center</textalign>
+          <onup>4</onup>
+          <ondown>6</ondown>
+          <onright>10</onright>
+        </control>              
+        <control>
+          <description>Highlights</description>
+          <type>button</type>
+          <id>6</id>
+          <hyperlink>1656544656</hyperlink>
+          <label>#ClickfinderPG.Translation.Highlights</label>
+          <textalign>center</textalign>
+          <onup>5</onup>
+          <ondown>7</ondown>
+          <onright>10</onright>
+        </control>
+        <control>
+          <description>Preview</description>
+          <type>button</type>
+          <id>7</id>
+          <hyperlink>1656544654</hyperlink>
+          <hyperlinkParameter>CPG.Preview</hyperlinkParameter>
+          <label>#ClickfinderPG.Translation.Preview</label>
+          <textalign>center</textalign>
+          <onup>6</onup>
+          <ondown>200</ondown>
+          <onright>10</onright>
+        </control>
+        <control>
+          <description>EpisodesPreview</description>
+          <type>button</type>
+          <id>200</id>
+          <hyperlink>1656544657</hyperlink>
+          <label>#ClickfinderPG.Translation.NewEpisodes</label>
+          <textalign>center</textalign>
+          <onup>7</onup>
+          <ondown>2</ondown>
+          <onright>10</onright>
+          <visible>plugin.isenabled(MP-TV Series)</visible>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

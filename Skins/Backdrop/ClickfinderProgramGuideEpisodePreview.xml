@@ -1,0 +1,449 @@
+<window>
+  <id>1656544657</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Clickfinder Program Guide</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <!-- <define>#header.BG.overlay:osdbackground1.png</define> -->
+  <controls>
+
+    <!-- Background & StreamedMP Layout -->
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>hover_ClickfinderProgramGuide.png</texture>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>Background FanArt Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#EpisodesPreviewFanArt</texture>
+    </control>
+
+    <control>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>black.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>TopBar Image</description>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>21</posY>
+      <width>1860</width>
+      <height>69</height>
+      <texture>ClickfinderPG_TopBarBG.png</texture>
+    </control>
+
+    <control>
+      <description>Date Time</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1866</posX>
+      <posY>38</posY>
+      <label>#date | #time</label>
+      <align>right</align>
+      <font>mediastream12</font>
+      <textcolor>ffa9d0f7</textcolor>
+    </control>
+
+    <!-- Tv Movie++ Last UpdateLabel-->
+    <control>
+      <description>TvMovie++ LastUpdate</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>38</posY>
+      <label>#SettingLastUpdate</label>
+      <font>mediastream10</font>
+      <align>left</align>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+
+
+    <!-- SeriesList & Controls-->
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>105</posY>
+      <width>915</width>
+      <height>945</height>
+      <texture>ClickfinderPG_ListBG.png</texture>
+    </control>
+    <control>
+      <description>label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>114</posY>
+      <label>#EpisodePreviewLabel</label>
+      <font>mediastream12</font>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Separator Image</description>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>165</posY>
+      <width>945</width>
+      <height>3</height>
+      <texture>ClickfinderPG_Sep.png</texture>
+    </control>
+
+    <control>
+      <type>listcontrol</type>
+      <id>10</id>
+      <onright>100</onright>
+      <onleft>2</onleft>
+      <onright>548</onright>
+      <posX>45</posX>
+      <posY>171</posY>
+      <width>885</width>
+      <height>954</height>
+      <spinWidth>45</spinWidth>
+      <spinHeight>45</spinHeight>
+      <spinPosX>855</spinPosX>
+      <spinPosY>120</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <spinCanFocus>no</spinCanFocus>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <keepaspectratio>yes</keepaspectratio>
+      <textureHeight>146</textureHeight>
+      <PinIconXOff>570</PinIconXOff>
+      <PinIconYOff>10</PinIconYOff>
+      <IconXOff>6</IconXOff>
+      <IconYOff>6</IconYOff>
+      <textXOff>6</textXOff>
+      <textYOff>15</textYOff>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <textXOff2>885</textXOff2>
+      <textYOff2>75</textYOff2>
+      <font2>mediastream12tc</font2>
+      <textcolor2>ff909090</textcolor2>
+      <textXOff3>165</textXOff3>
+      <textYOff3>75</textYOff3>
+      <font3>mediastream10</font3>
+      <textcolor3>ff909090</textcolor3>
+      <itemWidth>134</itemWidth>
+      <itemHeight>134</itemHeight>
+      <scrollOffset>2</scrollOffset>
+      <scrollbarXOff>0</scrollbarXOff>
+      <scrollbarwidth>15</scrollbarwidth>
+      <visible></visible>
+    </control>
+
+
+    <!-- RepeatsList & Controls-->
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>975</posX>
+      <posY>105</posY>
+      <width>915</width>
+      <height>945</height>
+      <texture>ClickfinderPG_ListBG.png</texture>
+    </control>
+    <control>
+      <description>label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1005</posX>
+      <posY>114</posY>
+      <label>#EpisodesPreviewSeriesHeaderLabel</label>
+      <font>mediastream12</font>
+      <textcolor>FFdddddd</textcolor>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Separator Image</description>
+      <type>image</type>
+      <posX>975</posX>
+      <posY>165</posY>
+      <width>945</width>
+      <height>3</height>
+      <texture>ClickfinderPG_Sep.png</texture>
+    </control>
+
+    <control>
+      <type>listcontrol</type>
+      <id>30</id>
+      <onright>2</onright>
+      <onleft>10</onleft>
+      <onup>30</onup>
+      <posX>1020</posX>
+      <posY>735</posY>
+      <width>825</width>
+      <height>354</height>
+      <spinWidth>30</spinWidth>
+      <spinHeight>30</spinHeight>
+      <spinPosX>1785</spinPosX>
+      <spinPosY>1005</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <spinCanFocus>no</spinCanFocus>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <keepaspectratio>yes</keepaspectratio>
+      <textureHeight>90</textureHeight>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>4</spaceBetweenItems>
+      <PinIconXOff>510</PinIconXOff>
+      <PinIconYOff>10</PinIconYOff>
+      <IconXOff>6</IconXOff>
+      <IconYOff>6</IconYOff>
+      <textXOff>3</textXOff>
+      <textYOff>3</textYOff>
+      <font>mediastream12</font>
+      <textcolor>ffffffff</textcolor>
+      <textXOff2>885</textXOff2>
+      <textYOff2>45</textYOff2>
+      <font2>mediastream12tc</font2>
+      <textcolor2>ff909090</textcolor2>
+      <textXOff3>102</textXOff3>
+      <textYOff3>45</textYOff3>
+      <font3>mediastream10</font3>
+      <textcolor3>ff909090</textcolor3>
+      <itemWidth>78</itemWidth>
+      <itemHeight>78</itemHeight>
+      <scrollOffset>2</scrollOffset>
+      <scrollbarXOff>630</scrollbarXOff>
+      <scrollbarwidth>15</scrollbarwidth>
+      <visible></visible>
+    </control>
+
+    <!-- Infos -->
+    <control>
+      <description>Series Poster Image</description>
+      <type>image</type>
+      <id>40</id>
+      <posX>1005</posX>
+      <posY>180</posY>
+      <width>300</width>
+      <height>258</height>
+      <filtered>yes</filtered>
+      <centered>no</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>1</id>
+      <description>TvWish Entry Image</description>
+      <type>image</type>
+      <posX>1737</posX>
+      <posY>117</posY>
+      <!--<width>450</width>-->
+      <height>45</height>
+      <texture>ClickfinderPGTvWish.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>string.equals(#EpisodesPreviewTvWishEntryFounded,true)+plugin.isenabled(TvWishListMP)</visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>TvWishList Button</description>
+      <type>button</type>
+      <id>548</id>
+      <hyperlink>70943675</hyperlink>
+      <hyperlinkParameter>eq(#currentmoduleid,'1656544652'), 'NEWTVWISH//EXPRESSION=(title like '#EpisodesPreviewTitle' ) AND (description like '%Neue Folge: %')//NAME=CPG: #EpisodesPreviewTitle: #ClickfinderPG.Translation.NewEpisodes</hyperlinkParameter>
+      <posX>1725</posX>
+      <posY>111</posY>
+      <width>156</width>
+      <height>45</height>
+      <label>TvWish</label>
+      <onleft>10</onleft>
+      <onright>30</onright>
+      <onup>2</onup>
+      <ondown>30</ondown>
+      <textalign>center</textalign>
+      <font>mediastream10tc</font>
+      <visible>string.equals(#EpisodesPreviewTvWishEntryFounded,false)+plugin.isenabled(TvWishListMP)</visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>Series Titel Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>180</posY>
+      <width>660</width>
+      <align>left</align>
+      <font>mediastream14tc</font>
+      <textcolor>ffffffff</textcolor>
+      <label>#EpisodesPreviewTitle</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Series RatingStars</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>240</posY>
+      <width>180</width>
+      <height>60</height>
+      <textureWidth>42</textureWidth>
+      <textureHeight>42</textureHeight>
+      <subitems>
+        <subitem>UserRatingStarOff.png</subitem>
+        <subitem>stargood.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#EpisodesPreviewSeriesRatingStar</percentage>
+      <visible>!string.starts(#DetailRatingStar,0)</visible>
+    </control>
+
+    <control>
+      <description>Series Label1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>300</posY>
+      <width>660</width>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <label>#EpisodesPreviewLabel1</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Series Label2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>348</posY>
+      <width>660</width>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <label>#EpisodesPreviewLabel2</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Series Label3</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1200</posX>
+      <posY>396</posY>
+      <width>660</width>
+      <align>left</align>
+      <font>mediastream12</font>
+      <textcolor>ff909090</textcolor>
+      <label>#EpisodesPreviewLabel3</label>
+      <wrapString> | </wrapString>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Series Summary</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>1005</posX>
+      <posY>465</posY>
+      <width>855</width>
+      <height>540</height>
+      <label>#EpisodesPreviewSeriesSummary</label>
+      <seperator>-------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+      <font>mediastream12</font>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Episode Description</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>1005</posX>
+      <posY>465</posY>
+      <width>855</width>
+      <height>255</height>
+      <label>#EpisodesPreviewEpisodeDescription</label>
+      <seperator>-------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+      <font>mediastream12</font>
+      <visible></visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+
+
+    <!-- ActionGroup -->
+    <import>ClickfinderProgramGuide.HiddenMenu.xml</import>
+
+
+    <control>
+      <id>9</id>
+      <type>animation</type>
+      <posX>1380</posX>
+      <posY>840</posY>
+      <width>120</width>
+      <height>36</height>
+      <textures>
+        common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;
+        common.waiting.6.png;common.waiting.7.png;common.waiting.8.png
+      </textures>
+      <Duration>0:0:01.5</Duration>
+    </control>
+    <control>
+      <id>8</id>
+      <type>animation</type>
+      <posX>435</posX>
+      <posY>516</posY>
+      <width>120</width>
+      <height>36</height>
+      <textures>
+        common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;
+        common.waiting.6.png;common.waiting.7.png;common.waiting.8.png
+      </textures>
+      <Duration>0:0:01.5</Duration>
+    </control>
+  </controls>
+</window>

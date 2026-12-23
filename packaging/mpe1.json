@@ -1,0 +1,3887 @@
+{
+  "name": "ClickfinderProgramGuide",
+  "id": "c4d5e6f7-a8b9-4c0d-9e1f-2a3b4c5d6e7f",
+  "version": [
+    1,
+    6,
+    4,
+    1005
+  ],
+  "author": "gheitmann",
+  "homepage": "https://github.com/gheitmann/ClickfinderProgramGuide",
+  "forum_page": "https://github.com/gheitmann/ClickfinderProgramGuide",
+  "description": "Clickfinder ProgramGuide plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{f80d5b34-266e-565f-a87b-241d332e4a73}-ClickfinderProgramGuide.dll",
+      "dest": "%Plugins%\\Windows\\ClickfinderProgramGuide.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{58e32e52-fd69-5042-bca7-ec4e7317057b}-enrichEPG.dll",
+      "dest": "%Plugins%\\Windows\\enrichEPG.dll",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f691bee0-e316-5573-bfc3-15700f717006}-TvdbLib.dll",
+      "dest": "%Base%\\TvdbLib.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{fd0c3dd5-f4e6-5d48-a9ea-915b190f067e}-de.xml",
+      "dest": "%Language%\\ClickfinderPG\\de.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f6104a08-4d2f-50c3-8e8b-e03345e04881}-ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{5661cdfa-a6f5-559c-93d0-81709891a041}-ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ecd68f3c-aa84-533b-bc6f-f213e4adc76a}-ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b2b30897-6d1c-5633-a409-5d7d71817ac1}-ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e79254fc-6ec6-51e5-ac93-d2176e193863}-ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{81d1a5a5-6a4f-5ae6-b0f8-2606c23a2463}-ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{9ba1c532-8546-5722-afb2-00efd7f4e508}-ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d8da6947-49c0-5b19-953d-ea8bdc0f8be5}-ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{89191542-9410-5ca7-8418-df2a955e0cca}-ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{35beb827-1380-5d08-889e-28533b469609}-ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{bc03450f-2322-53ec-b0fe-f48d35a3cf54}-ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPGTvWish.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{1f535841-118d-510d-b1c6-addd82d92b6c}-ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_R1.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2b05097d-9a04-5239-9c4b-437b32135914}-ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_R2.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e458c402-abc7-50d2-96a8-7fc00ddf02e9}-ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_R3.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{8108f267-b949-5931-beb5-f37b4b69a928}-ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_R4.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{16cb3a0a-e90a-5c80-ad56-40182ffacd3a}-ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_R5.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ca788b44-3f23-567a-98ef-92e632dd3c11}-ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_R6.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d2313680-52f6-515b-af1d-b01da0625114}-ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_recOnce.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{7e6e8b4e-b8cb-5623-8d5a-9f6f50606d43}-ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Titan\\Media\\ClickfinderPG_recSeries.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{686ad411-12a9-57be-abec-304019ea7cbb}-hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{480f7027-e950-54a6-801f-1151e1fd3fa0}-icon_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Titan\\Media\\icon_ClickfinderProgramGuide.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2d4dacef-863a-5335-b674-f6c2cde27946}-panel_Clickfinder ProgramGuide.png",
+      "dest": "%Skin%\\Titan\\Media\\panel_Clickfinder ProgramGuide.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{37433353-783d-59ba-8994-9b8792998b8d}-FSK0.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{a72105ee-f029-5de5-b8c9-1764351077e7}-FSK12.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{939a27fd-a3ac-5e8b-8b0e-f98ff61e0125}-FSK18.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{321bd115-b507-533e-ad57-728cd41eb180}-FSK6.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{189e4f92-daa6-50b2-af05-d9ad0d8a16b0}-dolby.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{4ef5d950-d892-5765-a1c0-e119d1833390}-hd.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{610e22c1-a0a5-5247-9450-96f5aa62f4e1}-sd.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{cc00f47e-c584-5f18-9d69-8ecaf42d379a}-stereo.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{58319b78-6be0-5fb4-b1f3-1d6ee9a10740}-ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{00fdda5c-fb88-5320-a2f6-4c11e5018e01}-ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{57aed55b-c53a-54d5-95b8-db8476e5b15d}-ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{7a74d9c7-6d78-54f4-b539-22406cae700a}-ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{83040cb8-2e68-547a-b90a-0808ba92547a}-ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{3284f015-f077-5ce3-9dc5-9f73f1442f6e}-ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{75cba160-8b2e-5bd3-a67e-382a88fd1d44}-ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{638e0ca9-84c5-5c5a-8970-b66807d41f66}-ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{fe176231-dc2a-5772-99d2-d3b53962e476}-ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{21e430e9-8b70-5812-b636-738b12286a3b}-ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPGTvWish.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{6132fe1c-a9b6-5b17-8102-c2091449f9f3}-ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{8b6823c5-4c65-5355-adb2-c8af10c8d641}-ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_ListBG.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e093486e-4066-58e2-9872-596d6d2ac37c}-ClickfinderPG_R1.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_R1.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ae8d53a4-674d-54e1-86a2-748428bd5eb5}-ClickfinderPG_R2.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_R2.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b2cf6b6d-35e2-5a75-b12e-243b9786f2f3}-ClickfinderPG_R3.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_R3.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b4d0ec29-02cb-5c09-acd4-e9995ca79ee9}-ClickfinderPG_R4.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_R4.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{bb534f72-5dfa-5320-a40f-b00554dfb14f}-ClickfinderPG_R5.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_R5.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{a7322baf-2dd7-5616-85a4-2ead9079a201}-ClickfinderPG_R6.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_R6.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{c1ca6e2d-a311-5881-a3a6-a5821f16e421}-ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_Sep.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ad5bf43b-e22a-57bf-a117-445d583a252c}-ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_SepHor.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{46709499-a08b-55ae-a184-b4a67f148565}-ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{99615ac8-f5d6-5275-afff-d785270d898c}-ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_overlay.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{10c9ba0f-7318-5db9-90b6-854eb112f583}-ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_recOnce.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{fec9fc88-e0db-5027-b19b-f259bb9b0f12}-ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\ClickfinderPG_recSeries.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{4d89c6d5-6a5f-5521-947e-c132bf737b53}-hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{5ed9954e-ef17-5c41-95e9-6930a94a4a07}-FSK0.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2e58bedc-b5f6-5b4c-8b8d-bc6a162c67c3}-FSK12.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e6c16b8d-e32d-516e-8e7a-922b72f3cc70}-FSK18.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{8e693506-f219-571d-bee4-4eaa1b0e7821}-FSK6.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{9c171485-9d7a-5dfd-8dc3-7c453dfe1c82}-dolby.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{64cd503c-da74-5742-a8af-6b31a1455236}-hd.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{88d6ef81-404a-57b7-bbc3-ac11a5577388}-sd.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{af50a198-542f-5d47-899f-693db97712f0}-stereo.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{0f327627-6cf4-5603-8442-63af509488f5}-ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{6db282c0-a112-5f7f-a2a8-1382eb82cd29}-ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e3cae3ac-cba1-53cd-9856-c2a6aa801c63}-ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{0b14d8e2-4156-5220-b7b6-7659953db315}-ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{6eec73b1-cb43-5368-a6c1-346510cb669e}-ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b39d37e1-5e8d-5f2d-80a2-cb0f772a1c0b}-ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2aae1fc7-635a-5333-befe-7650778b3e4f}-ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{6b54a1d0-12a2-51d5-b33e-e992c51a81e8}-ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\DefaultWide\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{5be4de31-3ffe-581d-9dbb-a08d1fdb9049}-ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPGTvWish.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{3bc73486-fb73-5b4d-b27a-f5611d56b785}-ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{32f9fd99-f08d-5b92-9ec1-8b05d3b372d0}-ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_ListBG.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{32a24d29-799b-5011-a9eb-5fc21b9dee18}-ClickfinderPG_R1.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_R1.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ddb69432-c2f1-5883-9303-65b054247448}-ClickfinderPG_R2.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_R2.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{be23a4a4-1767-5217-8c43-a7dcbd605932}-ClickfinderPG_R3.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_R3.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{43a27e20-f9da-5b16-984f-835f34458da5}-ClickfinderPG_R4.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_R4.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{dc9f34ce-f7ab-5ade-9704-171b27330efb}-ClickfinderPG_R5.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_R5.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{fd75d107-a022-57fd-9358-924e745c4e8d}-ClickfinderPG_R6.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_R6.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{91794c42-44f9-5f8d-af16-c0113211a191}-ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_Sep.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{c6544a1f-17cc-5413-9466-2ce75a988b42}-ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_SepHor.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{a983d41c-4721-58bf-a306-5b96ebbf57e1}-ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{109cb46b-d247-5a93-b3a5-b7ea1d26d5c5}-ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_overlay.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f221a959-8ef9-59c0-abc3-9c0e24d48e52}-ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_recOnce.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ba8ea4f1-1971-5c01-9c80-031a61489562}-ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\ClickfinderPG_recSeries.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2bc48a31-22ba-5318-aeb7-f3e42ef7bfcb}-hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{43fdb542-b731-5706-8cc6-696a1fab14e1}-FSK0.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{37116ce8-224c-5dfd-bded-5cb1f6f525ca}-FSK12.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{4c21e6b8-66cb-5ed1-90ab-d8b829f51dc5}-FSK18.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b4eebe48-d94d-55cd-b5cf-d9c2ffdbbfeb}-FSK6.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{ebf78672-357a-53b4-9d58-2ed5d00ab0f4}-dolby.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{187076e8-8b44-56a6-b864-bc881df657b9}-hd.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{76cf450b-49e1-562b-a24a-9c42021fda8d}-sd.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{6da8a406-baa2-55c6-8b7a-d5ac78daf5ad}-stereo.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\aMPed\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\aMPed\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\aMPed\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Apollo\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Apollo\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Apollo\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Ares\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Ares\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Ares\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Athena\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Athena\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Athena\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Backdrop\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Backdrop\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Backdrop\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Black Glass\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Black Glass\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Black Glass\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\CLR\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\CLR\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\CLR\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Frames\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Frames\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Frames\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Maya\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Maya\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Maya\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\MayaHD\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\MayaHD\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\MayaHD\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Reflex\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Reflex\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Reflex\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Titan\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuide.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideCategories.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideHighlights.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideItems.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Xface\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Xface\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Xface\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\XFactor\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\XFactor\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\XFactor\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuide.BasicHome.Overlay.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuide.HiddenMenu.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuide.HiddenMenu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuide.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuide.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideCategories.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideCategories.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideDetail.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideDialogSelect2.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideDialogSelect2.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideEpisodePreview.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideEpisodePreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideHighlights.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideHighlights.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideItems.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideItems.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPGTvWish.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPGTvWish.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_DetailBG.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_DetailBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_ListBG.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_ListBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_R1.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_R1.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_R2.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_R2.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_R3.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_R3.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_R4.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_R4.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_R5.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_R5.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_R6.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_R6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_Sep.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_Sep.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_SepHor.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_SepHor.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_TopBarBG.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_TopBarBG.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_overlay.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_overlay.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_recOnce.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_recOnce.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\ClickfinderPG_recSeries.png",
+      "dest": "%Skin%\\Xtreme\\Media\\ClickfinderPG_recSeries.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\hover_ClickfinderProgramGuide.png",
+      "dest": "%Skin%\\Xtreme\\Media\\hover_ClickfinderProgramGuide.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\FSK0.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\FSK12.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\FSK18.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\FSK6.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\dolby.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\dolby.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\hd.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\hd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\sd.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\sd.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media\\Logos\\ClickfinderPG\\stereo.png",
+      "dest": "%Skin%\\Xtreme\\Media\\Logos\\ClickfinderPG\\stereo.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\aMPed\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Apollo\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Ares\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Athena\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Avallanche\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Avalon\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Backdrop\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Black & White 1080\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Black Glass\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\CLR\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\DefaultWideHD\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Frames\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\LCARS\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Maya\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\MayaHD\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\mustayaluca\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Reflex\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\StreamedMP\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuide.window.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\TITANIUS\\ClickfinderProgramGuideSetting.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Xface\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\XFactor\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuide.window.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuide.window.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/ClickfinderProgramGuideSetting.xml",
+      "dest": "%Skin%\\Xtreme\\ClickfinderProgramGuideSetting.xml",
+      "update": "AlwaysOverwrite"
+    }
+  ]
+}
