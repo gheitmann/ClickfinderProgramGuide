@@ -1,8 +1,0 @@
-<window>
-  <id>165654465</id>
-    <allowoverlay>no</allowoverlay>
-  <controls>
-    <import>aMPed.settings.xml</import>
- 
-  </controls>
-</window>

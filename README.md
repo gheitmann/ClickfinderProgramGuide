@@ -6,11 +6,11 @@ version 1.6.4.0).
 
 | Item | Value |
 |---|---|
-| Port version | 1.6.4.1004 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
-| Package | `dist/ClickfinderProgramGuide-1.6.4.1004-MP139.mpe1` — 99 payload entries, 11,339,611 B, SHA-256 `b89f5ae625341b0198b176f100bbce777ad7da29a9e38d0b02bcb8c8ebd20acb` |
+| Port version | 1.6.4.1006 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
+| Package | `dist/ClickfinderProgramGuide-1.6.4.1006-MP139.mpe1` — 4 payload entries, 490,997 B, SHA-256 `63e6744525ba400f7e095d3279aae40ffc50bd6d80d0162a23ac72f6e24324a8` |
 | Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 673,280 B, AssemblyVersion 1.6.4.1004, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
 | Main payload | `%Plugins%\Windows\ClickfinderProgramGuide.dll`, `%Plugins%\Windows\enrichEPG.dll` (1.6.4.1, `NeverOverwrite`), `%Base%\TvdbLib.dll` (0.8.8.0, AnyCPU, `AlwaysOverwrite`), `%Language%\ClickfinderPG\de.xml` |
-| Optional group | "Legacy skin files" (default off): the 2014 skin files for Titan, StreamedMP and DefaultWide under `%Skin%\<Skin>\` |
+| Skin files | None: the window layouts are maintained by the MediaPortal 1.39 skin projects |
 | Requirements | MediaPortal 1.39 (x86 or x64); TV Movie EPG Import++ must have imported TV Movie programme data (`TvMovieProgram` table in the TV database). The Clickfinder database path (`tvdaten.mdb`) is only used for poster images. |
 
 ## What was changed for 1.39

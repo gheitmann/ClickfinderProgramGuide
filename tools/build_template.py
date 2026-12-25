@@ -18,7 +18,7 @@ PKG = os.path.join(ROOT, "packaging")
 SECTIONS = os.path.join(PKG, "sections.xml")
 OUT = os.path.join(PKG, "template.xml")
 NS = uuid.UUID("c46a4f62-1f8f-4e0d-9d5f-3d0f6a1c2b77")
-VERSION = (1, 6, 4, 1004)
+VERSION = (1, 6, 4, 1006)
 PROJECT = next(
     os.path.join(ROOT, name) for name in os.listdir(ROOT)
     if os.path.isdir(os.path.join(ROOT, name))
@@ -72,14 +72,14 @@ def main():
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    msg = "Clickfinder Program Guide 1.6.4.1004 targets MediaPortal 1.39. Other MP1 releases are unverified."
+    msg = "Clickfinder Program Guide 1.6.4.1006 targets MediaPortal 1.39. Other MP1 releases are unverified."
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
 
     root.append(copy.deepcopy(ET.parse(SECTIONS).getroot()))
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1004 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Clickfinder ProgramGuide 1.6.4.1006 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Scrounger; MediaPortal 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/ClickfinderProgramGuide"
@@ -93,9 +93,13 @@ def main():
         "assemblies (Core/TVDatabase/TvBusinessLayer/TvPlugin 1.39, enrichEPG 1.6.4.1, .NET 4.7.2, "
         "CompatibleVersion 1.39.0.0). The guide data is read from MediaPortal's TV database, so TV Movie "
         "EPG Import++ must have imported the TV Movie programme data (table TvMovieProgram); the old "
-        "Clickfinder database path is only needed for the poster images. Language: German (upstream file); "
-        "optional group with the legacy 2014 skin files for Titan, StreamedMP and DefaultWide.")
+        "Clickfinder database path is only needed for the poster images. Language: German (upstream file). "
+        "The window layouts are maintained by the MediaPortal 1.39 skin projects; the package ships no "
+        "skin files.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.6.4.1006: the package ships only the plugin payload (ClickfinderProgramGuide.dll, "
+        "enrichEPG.dll, TvdbLib.dll, de.xml) and no %Skin% files; the window layouts are maintained "
+        "by the MediaPortal 1.39 skin projects. Plugin binary unchanged. "
         "1.6.4.1004: Clickfinder 5.x leaves the detailed rating string (Sendungen.Bewertungen) empty, "
         "so TV Movie EPG Import++ stores program.starRating = -1 for imported programmes and the "
         "Movies views/categories that filter on starRating >= 1 returned 0 rows. The filter now also "
@@ -154,26 +158,8 @@ def main():
          "%Language%\\ClickfinderPG\\de.xml", "AlwaysOverwrite"),
     ])
 
-    skin_files = []
-    skin_root = os.path.join(PROJECT, "MediaPortal", "Skin")
-    for skin in ("Titan", "StreamedMP", "DefaultWide"):
-        base = os.path.join(skin_root, skin)
-        if not os.path.isdir(base):
-            continue
-        for dirpath, _, names in os.walk(base):
-            for name in sorted(names):
-                full = os.path.join(dirpath, name)
-                sub = os.path.relpath(full, base)
-                skin_files.append((
-                    rel(full),
-                    "%%Skin%%\\%s\\%s" % (skin, sub.replace(os.sep, "\\")),
-                    "AlwaysOverwrite",
-                ))
-    if skin_files:
-        add_group(items, "Skins", "Legacy skin files", False,
-                  "Old 2014 skin files for Titan, StreamedMP and DefaultWide (not the 1.39 default skin DefaultWideHD; "
-                  "enable only if the active skin has no ClickfinderProgramGuide.xml)", skin_files)
-
+    # Skin layouts are owned by the MediaPortal 1.39 skin projects; the package
+    # ships no %Skin% files.
     total = sum(len(g.findall("Files/Items/FileItem")) for g in items)
     ET.indent(ET.ElementTree(root), space="  ")
     os.makedirs(PKG, exist_ok=True)
