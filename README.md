@@ -77,3 +77,15 @@ and the Clickfinder image/database folder. TvdbLib 0.8.8.0 is shipped rebuilt as
 Original plugin: Scrounger, <https://github.com/Scrounger/clickfinder-programguide> (see `NOTICE.md`).
 `External/enrichEPG.dll` is version 1.6.4.1 from the official TV Movie EPG Import++ repository
 (<https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP>).
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (ClickfinderProgramGuide, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![ClickfinderProgramGuide – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![ClickfinderProgramGuide – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![ClickfinderProgramGuide – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![ClickfinderProgramGuide – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
