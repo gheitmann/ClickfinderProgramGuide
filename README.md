@@ -89,3 +89,5 @@ Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification
 | Apollo | Main window | ![ClickfinderProgramGuide - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
 | Ares | Interaction state | ![ClickfinderProgramGuide - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
 | Ares | Main window | ![ClickfinderProgramGuide - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Apollo | Detail window | ![ClickfinderProgramGuide - Apollo - Detail window](docs/screenshots/x64-Apollo-detail-03.png) |
+| Ares | Detail window | ![ClickfinderProgramGuide - Ares - Detail window](docs/screenshots/x64-Ares-detail-03.png) |
