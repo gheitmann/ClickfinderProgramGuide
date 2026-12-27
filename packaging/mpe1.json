@@ -1,37 +1,37 @@
 {
-  "name": "ClickfinderProgramGuide",
-  "id": "c4d5e6f7-a8b9-4c0d-9e1f-2a3b4c5d6e7f",
-  "version": [
-    1,
-    6,
-    4,
-    1006
-  ],
-  "author": "gheitmann",
-  "homepage": "https://github.com/gheitmann/ClickfinderProgramGuide",
-  "forum_page": "https://github.com/gheitmann/ClickfinderProgramGuide",
-  "description": "Clickfinder ProgramGuide plugin for MediaPortal 1.39.",
-  "release_date": "2026-12-25T00:00:00",
-  "files": [
-    {
-      "local": "packaging/payload/{f80d5b34-266e-565f-a87b-241d332e4a73}-ClickfinderProgramGuide.dll",
-      "dest": "%Plugins%\\Windows\\ClickfinderProgramGuide.dll",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "packaging/payload/{58e32e52-fd69-5042-bca7-ec4e7317057b}-enrichEPG.dll",
-      "dest": "%Plugins%\\Windows\\enrichEPG.dll",
-      "update": "NeverOverwrite"
-    },
-    {
-      "local": "packaging/payload/{f691bee0-e316-5573-bfc3-15700f717006}-TvdbLib.dll",
-      "dest": "%Base%\\TvdbLib.dll",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "packaging/payload/{fd0c3dd5-f4e6-5d48-a9ea-915b190f067e}-de.xml",
-      "dest": "%Language%\\ClickfinderPG\\de.xml",
-      "update": "AlwaysOverwrite"
-    }
-  ]
+ "name": "ClickfinderProgramGuide",
+ "id": "c4d5e6f7-a8b9-4c0d-9e1f-2a3b4c5d6e7f",
+ "version": [
+  1,
+  6,
+  4,
+  1007
+ ],
+ "author": "gheitmann",
+ "homepage": "https://github.com/gheitmann/ClickfinderProgramGuide",
+ "forum_page": "https://github.com/gheitmann/ClickfinderProgramGuide",
+ "description": "Clickfinder ProgramGuide plugin for MediaPortal 1.39.",
+ "release_date": "2026-12-27T00:00:00",
+ "files": [
+  {
+   "local": "packaging/payload/{f80d5b34-266e-565f-a87b-241d332e4a73}-ClickfinderProgramGuide.dll",
+   "dest": "%Plugins%\\Windows\\ClickfinderProgramGuide.dll",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "packaging/payload/{58e32e52-fd69-5042-bca7-ec4e7317057b}-enrichEPG.dll",
+   "dest": "%Plugins%\\Windows\\enrichEPG.dll",
+   "update": "NeverOverwrite"
+  },
+  {
+   "local": "packaging/payload/{f691bee0-e316-5573-bfc3-15700f717006}-TvdbLib.dll",
+   "dest": "%Base%\\TvdbLib.dll",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "packaging/payload/{fd0c3dd5-f4e6-5d48-a9ea-915b190f067e}-de.xml",
+   "dest": "%Language%\\ClickfinderPG\\de.xml",
+   "update": "AlwaysOverwrite"
+  }
+ ]
 }

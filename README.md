@@ -50,6 +50,13 @@ version 1.6.4.0).
   omitted (placeholder `1=1`) for an empty value or `All Channels`; the group lists in `Setup.vb` and
   `EditCategorie.vb` include `All Channels` and select it when the stored value is empty.
 
+- 1.6.4.1007: `GuiDetail.vb` no longer assumes the optional CoverFlow control (skin control 10).
+  The 1.39 Apollo/Ares detail layouts ship no CoverFlow, so `_Coverflow.Clear()` in
+  `DetailGuiWindow.OnPageLoad()` threw a `NullReferenceException`; every `#Detail*` property
+  stayed unset and the window showed the raw property tokens. CoverFlow access is now
+  skipped when the control is missing, `ShowCPGDetails()` guards a missing programme, and
+  the properties are filled again.
+
 ## Build and package
 
 ```powershell

@@ -79,8 +79,13 @@ Namespace ClickfinderProgramGuide
                 MyLog.Info("[DetailGuiWindow] -------------[OPEN]-------------")
                 MyLog.Info("[DetailGuiWindow]: [HyperlinkParameter]: {0}", _loadParameter)
 
-                _Coverflow.Clear()
-                _Coverflow.Visible = False
+                ' the CoverFlow (skin control 10) is optional: layouts without it
+                ' (for example the 1.39 Apollo/Ares detail layouts) must not break
+                ' the detail window and leave every #Detail property unset
+                If _Coverflow IsNot Nothing Then
+                    _Coverflow.Clear()
+                    _Coverflow.Visible = False
+                End If
 
                 If String.IsNullOrEmpty(_loadParameter) = False Then
                     If InStr(_loadParameter, "TITLE: ") > 0 Then
@@ -191,7 +196,7 @@ Namespace ClickfinderProgramGuide
                 End If
 
                 'CoverFlow füllen
-                If _DetailGuiWindowList.Count > 0 Then
+                If _DetailGuiWindowList.Count > 0 AndAlso _Coverflow IsNot Nothing Then
                     For Each _Item In _DetailGuiWindowList
                         _Coverflow.Add(_Item)
                     Next
@@ -199,8 +204,10 @@ Namespace ClickfinderProgramGuide
                     _Coverflow.Visible = True
                 End If
 
-                Dim _FocusedItemIndex As Integer = _DetailGuiWindowList.FindIndex(Function(x) x.ItemId = _DetailTvMovieProgram.idProgram)
-                GUICoverFlow.SelectItemControl(GetID, _Coverflow.GetID, _FocusedItemIndex)
+                If _Coverflow IsNot Nothing AndAlso _DetailTvMovieProgram IsNot Nothing Then
+                    Dim _FocusedItemIndex As Integer = _DetailGuiWindowList.FindIndex(Function(x) x.ItemId = _DetailTvMovieProgram.idProgram)
+                    GUICoverFlow.SelectItemControl(GetID, _Coverflow.GetID, _FocusedItemIndex)
+                End If
 
             Catch ex As Exception
                 MyLog.Error("[DetailGuiWindow]: [OnPageLoad]: exception err:" & ex.Message & " stack:" & ex.StackTrace)
@@ -224,7 +231,7 @@ Namespace ClickfinderProgramGuide
             action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_PAGE_DOWN Or _
              action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_END Or _
              action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_HOME Then
-                If _Coverflow.IsFocused = True Then
+                If _Coverflow IsNot Nothing AndAlso _Coverflow.IsFocused = True Then
 
                     _DetailTvMovieProgram = TVMovieProgram.Retrieve(CInt(_Coverflow(_Coverflow.SelectedListItemIndex).ItemId))
 
@@ -333,7 +340,7 @@ Namespace ClickfinderProgramGuide
             '    End Select
             'End If
 
-            If control Is _Coverflow Then
+            If _Coverflow IsNot Nothing AndAlso control Is _Coverflow Then
                 If actionType = MediaPortal.GUI.Library.Action.ActionType.ACTION_SELECT_ITEM Then
                     ShowMenu(TVMovieProgram.Retrieve(_Coverflow.SelectedListItem.ItemId))
                 End If
@@ -498,6 +505,11 @@ Namespace ClickfinderProgramGuide
         Private Sub ShowCPGDetails()
 
             Try
+                If _DetailTvMovieProgram Is Nothing Then
+                    MyLog.Error("[DetailGuiWindow]: [ShowCPGDetails]: no program loaded - properties not set")
+                    Exit Sub
+                End If
+
                 Dim _recordingStatus As String = String.Empty
 
                 Translator.SetProperty("#DetailSource", "Clickfinder")
