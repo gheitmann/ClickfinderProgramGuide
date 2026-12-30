@@ -231,7 +231,8 @@ Namespace ClickfinderProgramGuide
             action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_PAGE_DOWN Or _
              action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_END Or _
              action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_HOME Then
-                If _Coverflow IsNot Nothing AndAlso _Coverflow.IsFocused = True Then
+                If _Coverflow IsNot Nothing AndAlso _Coverflow.IsFocused = True AndAlso _
+                   _Coverflow.SelectedListItemIndex >= 0 AndAlso _Coverflow.SelectedListItemIndex < _Coverflow.Count Then
 
                     _DetailTvMovieProgram = TVMovieProgram.Retrieve(CInt(_Coverflow(_Coverflow.SelectedListItemIndex).ItemId))
 

@@ -6,9 +6,9 @@ version 1.6.4.0).
 
 | Item | Value |
 |---|---|
-| Port version | 1.6.4.1006 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
-| Package | `dist/ClickfinderProgramGuide-1.6.4.1006-MP139.mpe1` — 4 payload entries, 490,997 B, SHA-256 `63e6744525ba400f7e095d3279aae40ffc50bd6d80d0162a23ac72f6e24324a8` |
-| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 673,280 B, AssemblyVersion 1.6.4.1004, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
+| Port version | 1.6.4.1007 (AnyCPU, .NET Framework 4.7.2, built against MediaPortal 1.39.0.0) |
+| Package | `dist/ClickfinderProgramGuide-1.6.4.1007-MP139.mpe1` — 4 payload entries, 491,331 B, SHA-256 `71659366b88cef85766b8168302042da04bee9987323d5af8b47afc30a2557b4` |
+| Plugin DLL | `bin/Release/ClickfinderProgramGuide.dll` — 673,792 B, AssemblyVersion 1.6.4.1007, `CompatibleVersion("1.39.0.0", "1.1.6.27644")` |
 | Main payload | `%Plugins%\Windows\ClickfinderProgramGuide.dll`, `%Plugins%\Windows\enrichEPG.dll` (1.6.4.1, `NeverOverwrite`), `%Base%\TvdbLib.dll` (0.8.8.0, AnyCPU, `AlwaysOverwrite`), `%Language%\ClickfinderPG\de.xml` |
 | Skin files | None: the window layouts are maintained by the MediaPortal 1.39 skin projects |
 | Requirements | MediaPortal 1.39 (x86 or x64); TV Movie EPG Import++ must have imported TV Movie programme data (`TvMovieProgram` table in the TV database). The Clickfinder database path (`tvdaten.mdb`) is only used for poster images. |
@@ -63,7 +63,7 @@ version 1.6.4.0).
 python tools\build.py            # VS BuildTools MSBuild, refasm path C:\OpenCode\mp-tools\refasm\pkg\build
 python tools\build_template.py   # packaging\template.xml
 MpeIndex.exe packaging\template.xml packaging\indexed.xml
-python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.1004-MP139.mpe1 + .sha256
+python tools\package.py          # dist\ClickfinderProgramGuide-1.6.4.1007-MP139.mpe1 + .sha256
 ```
 
 ## Runtime test (MediaPortal 1.39, .NET 4.7.2)
