@@ -287,9 +287,15 @@ Namespace ClickfinderProgramGuide
             If action.wID = MediaPortal.GUI.Library.Action.ActionType.ACTION_KEY_PRESSED Then
                 If action.m_key IsNot Nothing Then
                     If action.m_key.KeyChar = 114 Then
-                        MyLog.[Debug]("[DetailGuiWindow] [OnAction]: Keypress - KeyChar={0} ; KeyCode={1} ; Actiontype={2}", action.m_key.KeyChar, action.m_key.KeyCode, action.wID.ToString)
+                        Try
+                            If _DetailTvMovieProgram IsNot Nothing Then
+                                MyLog.[Debug]("[DetailGuiWindow] [OnAction]: Keypress - KeyChar={0} ; KeyCode={1} ; Actiontype={2}", action.m_key.KeyChar, action.m_key.KeyCode, action.wID.ToString)
 
-                        Helper.LoadTVProgramInfo(_DetailTvMovieProgram.ReferencedProgram)
+                                Helper.LoadTVProgramInfo(_DetailTvMovieProgram.ReferencedProgram)
+                            End If
+                        Catch ex As Exception
+                            MyLog.Error("[Record Button]: exception err: {0} stack: {1}", ex.Message, ex.StackTrace)
+                        End Try
                     End If
                 End If
             End If
