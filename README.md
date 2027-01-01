@@ -1,5 +1,13 @@
 # Clickfinder ProgramGuide — MediaPortal 1.39 port
 
+## Original project
+
+- Original repository: https://github.com/Scrounger/clickfinder-programguide
+- Original author(s): Scrounger
+- Licence: See the upstream repository (no separate licence file in the imported tree).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial MediaPortal 1.39 port of **Clickfinder ProgramGuide** by Scrounger
 (upstream: <https://github.com/Scrounger/clickfinder-programguide>, HEAD of 12 February 2014,
 version 1.6.4.0).
